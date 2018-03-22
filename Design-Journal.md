@@ -8,7 +8,7 @@
 - Wikipedia is of high priority to Kiwix. The goal is to split Wikipedia’s ZIM file content into smaller parts
 - Another thing to mention is the dynamic of the MediaWiki platform and collaborate with Wikis that use the open source software.
 - Incorporate the possibility to incorporate ZIM extensions and updates. ZIM extensions allow to add content to existing ZIM files. ZIM updates allow to update content in existing ZIM files
-	- [ ] Emmanuel and Mathieu are going to clarify if the technology is available or not
+	- [ ] @kelson42 and @mgautierfr are going to clarify if the technology is available or not.
 
 > Is there a use case for readers that switch devices? E.g. look up an article on Desktop then continue to read on Mobile? Any plans to incorporate a sync service that checks which libraries have been downloaded on a platform? (or would it not comply with Kiwix’s whole „offline philosophy“?)
 
