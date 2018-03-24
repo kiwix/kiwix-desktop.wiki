@@ -29,3 +29,5 @@ No there’s no plan to incorporate syncing in the near future.
 > Do we have existing Kiwix style conventions that need to be considered?
 
 > Do we have stats, analytics for Kiwix apps on different platforms? (downloads/installs per platform, daily active users, session duration, etc.)
+
+> About existing resources, is there an icon library from iOS or Android that could be reused for the Windows app?
