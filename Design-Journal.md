@@ -1,5 +1,5 @@
 # 20.03.18
-## Questions to Emmanuel / Mathieu
+## Questions to Emmanuel / Matthieu
 > What is the vision (mission statement) of Kiwix for the next few years? What is planned in regards to the app portfolio? Which features are in the pipeline? Would be valuable information to consider while designing the „new generation“ of Kiwix Windows apps.
 
 - Increase available content and quality that can be used with Kiwix. Today, there are 2’000 ZIM files available, in a year, there will be 10’000.
