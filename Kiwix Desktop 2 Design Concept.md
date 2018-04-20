@@ -53,7 +53,7 @@ Please be aware that this document is work in progress and will be updated regul
 - Searches x too
 - [ ] Design: Empty state of search field? What is displayed when there are no books added yet? What is display when the search field is clicked on? Bookmarks? Recent search? Safari displays bookmarks and frequently visited. Chrome and FF don’t use the pattern.
 
-##### Search Filter
+#### Search Filter
 - Default Search -> All books
 - Show active filter number when a filter is set
 - The goal is to find content and not bother users with settings
