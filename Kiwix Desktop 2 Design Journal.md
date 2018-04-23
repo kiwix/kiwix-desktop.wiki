@@ -10,7 +10,8 @@ This document is work in progress and will be updated regularly. I’ll try to k
 - Stars/Favorites: Changed favorites treatment so it works well together with having a filter on the right side. Favorite stars appear if an article has been loaded and replace the search icon in the address bar
 - Grouped search suggestions: I updated the search dropdown with grouped search suggestions. One is "Kiwix search" and the other "Favorites and History". Naming / labeling of favorites to be discussed. We’ve talked about incorporating a reading list in our dedicated design meeting last week. Bookmarks / reading lists will be treated at a later stage since it’s not defined as priority. 
 - Book Filtering and Iconography: I changed filter pattern according to design review feedback with the foundation. Changed it because active filters would be hard to indicate with the previous pattern + it’s a secondary action.
-- Created Kiwix `Desktop 2 Design Concept` and `Kiwix Desktop 2 Design Journal` on Github document to be fully transparent about the design process
+- Updated the [InVision Prototype link](https://wikimedia.invisionapp.com/share/RFHCLL1J4CG#/screens) and screens to match the changes mentioned above
+- Created [Kiwix Desktop 2 Design Concept](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Concept) and [Kiwix Desktop 2 Design Journal ](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Journal)on Github document to be fully transparent about the design process
 
 ### Up Next
 - Library and Download of Books 
