@@ -68,8 +68,9 @@ Please be aware that this document is work in progress and will be updated regul
 ### Settings
 - Menu Bar: Visible on mouse over by default, maybe provide a setting to have it always visible
 
-## Future
+## Future / Feature ideas
 - [ ] Browsing history? Similar to web browsers? E.g. when searching books?
 - [ ] Open quickly feature? Similar to a code editors
 - [ ] Reading mode, similar to Safari?
 - [ ] Enhanced filter capabilities
+- [ ] From Stéphane: Export a reading list so as to share it with nearby users. The discussion was about a teacher preparing a curriculum and sharing it with his/her many students
