@@ -1,10 +1,7 @@
 # Kiwix Desktop 2 Design Concept
 ## About this document
 Please be aware that this document is work in progress and will be updated regularly.
-
-## To discuss
-- [ ] Is library and books the right terminology for Kiwix content? It includes content from different source. Also from what I’ve learned from Emmanuel and Stéphane about Kiwix’s vision to be an offline browser for different sources. 
-
+s
 ## Minimum Viable Product (MVP)
 ### General
 - If the application is closed with a book open, it should reopen with the last  book opened
@@ -62,7 +59,7 @@ Please be aware that this document is work in progress and will be updated regul
 		- The tab bar stays visible all the time (also in full screen)
 	- If viewport size is narrow, functionalities/icons that don’t fit the available space are grouped within show/hide „more“ panel 
 
-- [ ] Todo (Robin): Define behavior of show/hide „more panel“ and deliver visual design for it
+- [x] Todo (Robin): Define behavior of show/hide „more panel“ and deliver visual design for it
 
 ### TOC
 - [ ] Todo (Robin): TOC design/concept
@@ -92,7 +89,6 @@ Please be aware that this document is work in progress and will be updated regul
 
 ### Library
 #### [How to navigate to, browse and search the library](https://wikimedia.invisionapp.com/d/main#/console/14005283/294126319/preview) (InVision Screen # 12-13)
-
 - As in Kiwix Desktop 1, users can access the library via the library icon the toolbar
 - It’s a shortcut and opens a new tab that is called „Kiwix Library“
 - The tab will always open as a first tab but can be dragged and dropped by users
@@ -114,9 +110,9 @@ Please be aware that this document is work in progress and will be updated regul
 - [ ] Todo (Robin): Design of the language and category dropdown. It will work/look similarly to book filter in the toolbar. Goal is to design „1 standard dropdown style to rule them all“, so we don’t have to develop multiple variations of it.
 - [ ] Question @Team: Do we need a list view of the books? I’ve added the iconography for list view to the mockups. I suggest to not go down that path for the first version but if you think Kiwix users might miss it, please intervene.
 - [ ] Question @Team: What would best fit as a default view once the Kiwix Library has been accessed (Newest book? A-Z? Curated content à la app store (e.g. with a featured section)
+- [ ] Question @Team: Is library and books the right terminology for Kiwix content?
 
 #### [Download and open books](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126314) (InVision Screen # 14-17)
-
 - Books can be downloaded by clicking the blue download button
 - Once clicked, this button appearance changes to display the download process in percentage (64%) and a loading indicator (spinner)
 - To also indicate that a book is currently downloaded, an icon with the status is added to the main toolbar of the app. This makes sure that users are informed about an ongoing download in all views of the app. A click on that icon takes the user to the Kiwix library tab which lists books that are currently downloaded first
@@ -125,7 +121,6 @@ Please be aware that this document is work in progress and will be updated regul
 - „Open“ opens the home page of the book in a new tab next the „Kiwix library“ tab and adds a book specific filter to the article search in the app’s toolbar. The user assumption here is that once a user decides to open a specific book, the search should only display results from within the book. The filter in the toolbar however, can be reset at any time
 
 #### [Updating / extending books](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126321) (InVision Screen # 18-20)
-
 - If a book update is available: an „Update“ indicator appears on the top right of a book item
 - The update indicator works similar to the „Download“ functionality explained in „Download and open books“: once clicked, the button appearance changes to display status of the update. Also, the app’s toolbar displays the current status of the download.
 - Once updated, the book’s meta info „Latest Update“ displays the latest update date, in this case (27 Apr 2018)
@@ -134,7 +129,6 @@ Please be aware that this document is work in progress and will be updated regul
 - [ ] Question @Team: I’m not quite sure yet how extensions will  completely work yet but I envision a similar process as for the updates. Do you see any obstacles in treating extensions similar to updates? (from a design perspective, not technical)
 
 #### [Book item information architecture](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126311) (InVision Screen # 21-23)
-
 - A slider element indicated with three dots is located below the most important meta details of a book (File Size, Article Count, Latest Update)
 - A click on one of the inactive dots reveals more details (Indexed, Media Count, Creator, Publisher, ID)
 - The camera icon on the top left of a book item indicates that the book contains imagery. 
