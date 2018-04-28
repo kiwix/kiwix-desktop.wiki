@@ -2,10 +2,115 @@
 ## About this document
 This document is work in progress and will be updated regularly. I’ll try to keep these notes as comprehensible as possible but it might occur that context might miss here and there.
 
-## 2018-04-20 | Design Day
-### Questions
-- [ ] What typeface should we use on Linux? Default typeface?
+## 2018-04-27 | Design Update
+Hi everyone
 
+Here’s the weekly Kiwix Desktop 2 Design Update. I’ve been intensively working on the library concept and visualization of it. All [screens on InVision](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/292693472) are up to date. These are the main parts I’ve set the focus on:
+
+- How to navigate to, browse and search the library
+- Download and open books
+- Updating / extending books
+- Book item information architecture
+
+[**How to navigate to, browse and search the library**](https://wikimedia.invisionapp.com/d/main#/console/14005283/294126319/preview) (InVision Screen # 12-13)
+
+- As in Kiwix Desktop 1, users can access the library via the library icon the toolbar
+- It’s a shortcut and opens a new tab that is called „Kiwix Library“
+- The tab will always open as a first tab but can be dragged and dropped by users
+- To avoid cluttering the interface: if users clicks the library icon in the toolbar and the „Kiwix Library“ tab has been opened before, it redirects users to the tab that’s already open
+- Default view prioritization: 1) Ongoing book downloads / updates 2) Local books 3) Online books that can be downloaded
+- Book search:
+	- The search functionality is straight forward, typing a term updates the grid view below with matching results (no auto suggestion to keep this simple)
+	- The search includes matches from local and online books
+	- Local books get listed first when the search term matches
+- Book filters:
+	- Most important filters can be set on the right side of the library search.
+	- All | Local: „All“ displays online and offline books, „Local“ only displays books that have been downloaded before
+	- All Languages: After choosing a language (or multiple languages), the book results view gets updated and only shows results from the selected languages
+	- All Categories: Similar to the iOS app: Content can be sorted by category, e.g. Wikipedia, Wikivoyage, Wikibooks, etc., multiple categories can be set here
+- Display options:
+	- Grid view (default) and list view: Lets users switch the view (list view not designed yet, see question below)
+	- Sort By: Lets users sort by name, size and release date
+
+- [ ] Todo (Robin): Design of the language and category dropdown. It will work/look similarly to book filter in the toolbar. Goal is to design „1 standard dropdown style to rule them all“, so we don’t have to develop multiple variations of it.
+- [ ] Question @Team: Do we need a list view of the books? I’ve added the iconography for list view to the mockups. I suggest to not go down that path for the first version but if you think Kiwix users might miss it, please intervene.
+- [ ] Question @Team: What would best fit as a default view once the Kiwix Library has been accessed (Newest book? A-Z? Curated content à la app store (e.g. with a featured section)
+
+[**Download and open books**](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126314) (InVision Screen # 14-17)
+
+- Books can be downloaded by clicking the blue download button
+- Once clicked, this button appearance changes to display the download process in percentage (64%) and a loading indicator (spinner)
+- To also indicate that a book is currently downloaded, an icon with the status is added to the main toolbar of the app. This makes sure that users are informed about an ongoing download in all views of the app. A click on that icon takes the user to the Kiwix library tab which lists books that are currently downloaded first
+- Once a book is downloaded, the blue button changes to a black „Open“ button and a secondary call to action (CTA) is added („Remove“). Both elements indicate that the book is now available offline in the local library
+- „Remove“ will remove the book again from the local library
+- „Open“ opens the home page of the book in a new tab next the „Kiwix library“ tab and adds a book specific filter to the article search in the app’s toolbar. The user assumption here is that once a user decides to open a specific book, the search should only display results from within the book. The filter in the toolbar however, can be reset at any time
+
+[**Updating / extending books**](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126321) (InVision Screen # 18-20)
+
+- If a book update is available: an „Update“ indicator appears on the top right of a book item
+- The update indicator works similar to the „Download“ functionality explained in „Download and open books“: once clicked, the button appearance changes to display status of the update. Also, the app’s toolbar displays the current status of the download.
+- Once updated, the book’s meta info „Latest Update“ displays the latest update date, in this case (27 Apr 2018)
+
+- [ ] Todo (Robin): Design a notification system (native notifications on Windows or Linux?) for the user that informs about a finished download? Question @Mathieu: Is it possible to use the native notification system on Windows? Does something like that exist on Linux too and could we use it?
+- [ ] Question @Team: I’m not quite sure yet how extensions will  completely work yet but I envision a similar process as for the updates. Do you see any obstacles in treating extensions similar to updates? (from a design perspective, not technical)
+
+[**Book item information architecture**](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126311) (InVision Screen # 21-23)
+
+- A slider element indicated with three dots is located below the most important meta details of a book (File Size, Article Count, Latest Update)
+- A click on one of the inactive dots reveals more details (Indexed, Media Count, Creator, Publisher, ID)
+- The camera icon on the top left of a book item indicates that the book contains imagery. 
+
+- [ ] Question @Team: It’s currently foreseen that the indicator on the top left only indicates if a book contains pictures. Should we add an indicator, e.g. for other media (video/audio) as well there? A possible solution is also to use a general icon for media, which indicates that the book contains imagery, audio or video
+- [ ] Question @Team: Do you agree with the current prioritization of the meta infos of a book or would you suggest another order here? Also appreciate any general feedback about a book item.
+
+Please leave feedback in this email thread or comment on the screens directly on InVision. There’s still a lot to discuss and do from a design perspective but we’re on a good way.
+
+Btw., I’ve also updated the [concept document](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Concept) on Github. Looking forward to talk about it on Monday, 07.05.18 18:30-19:00.
+
+As a reminder, I’ll be on vacation next week (W18), but if you consider something a blocker for development, feel free to reach out, it’s no problem.
+
+Thanks,
+Robin
+
+## 2018-04-25 | Reading Design Review
+**Updates**
+- Refined search and filter concept: https://wikimedia.invisionapp.com/d/main/#/projects/prototypes/14005283
+- Regularly updated design concept and journal on Github: 
+	- https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Concept
+	- https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Journal
+	- Robin on vacation next week
+		
+**Design critique**
+Kiwix Library Terminology and Iconography
+- Est. time required: 10 min
+- Type of work being shared: In-process mocks
+- Goal(s) of critique:  Get suggestions for a fitting term and icon
+- Comments/Notes: 
+	- Link: https://wikimedia.invisionapp.com/share/78HIF7STPCQ
+	- Pau: Library terminology and icon option is ok, but a single book is not representative as a library
+	- Carolyn: Concerned that the Kiwix icon is a bit too complex scaled at that size
+	- Alex: 
+		- Suggests „Explore“, „Compass“ (Carolyn +1), „Browse“, „Store“
+		- Use Kiwix logo as home icon/button? 
+		- Filter Feedback: „All | Local“ instead of „All“ | „Online“ | „Local“ 
+	- Rita: Library icon could be a bit more "library style", have a look at Firefox library icon
+
+## 2018-04-24 | Kiwix Weekly Call 
+- Updated the screens on InVision. It also incorporates feedback from design review at the foundation last week 
+	- https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Journal
+	- The updates include
+		- Filter on the right side in the address bar (secondary action)
+		- Grouped search suggestions in address bar
+		- Favorite star on the right side (will evolve to reading lists at a later stage) 
+- Design Journal and Concept
+	- https://wikimedia.invisionapp.com/share/RFHCLL1J4CG
+	- https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Concept
+- Working on library concept / design this week and upload it to InVision, will to describe it as good as possible
+	- If there’s something urgent or a blocker, please let me know next Monday 
+- Robin on vacation next week
+- Suggestion: Review screens on InVision and get back to me if something is unclear
+
+## 2018-04-20 | Design
 ### Done
 - Stars/Favorites: Changed favorites treatment so it works well together with having a filter on the right side. Favorite stars appear if an article has been loaded and replace the search icon in the address bar
 - Grouped search suggestions: I updated the search dropdown with grouped search suggestions. One is "Kiwix search" and the other "Favorites and History". Naming / labeling of favorites to be discussed. We’ve talked about incorporating a reading list in our dedicated design meeting last week. Bookmarks / reading lists will be treated at a later stage since it’s not defined as priority. 
