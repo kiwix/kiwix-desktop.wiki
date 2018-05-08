@@ -2,6 +2,40 @@
 ## About this document
 This document is work in progress and will be updated regularly. I’ll try to keep these notes as comprehensible as possible but it might occur that context might miss here and there.
 
+## 2018-05-07 | Design Feedback Call with Emmanuel and Mathieu
+
+Mathieu: 
+	- Library Feedback:
+		- Filter for downloading ZIM
+		- Enough distinction with 2 buttons (change of color probably not necessary, +1 by Emmanuel)
+
+Emmanuel:
+- Mentions that the design should work with right to left languages (Robin: this is considered in the designs)
+- About opening a book: use the existing tab if there’s one open
+- Concern about updating books: Users currently have limited details about the update, suggests to add link for more info
+	- Mentions a card switch (Robin: Release notes?)
+	- There are different updates (versions) available for one ZIM file, let users choose which one they want to download
+	- Introduce a filter for cloud and local books?
+- Download button: 
+	- Version with images / without images, the iconography (camera) won’t be needed anymore with a pattern like this
+	- At time when you download, choose the download with or without images
+- About extensions: 
+	- More articles available
+	- It probably won’t be implemented in this version
+- More (meta information) indicator:
+	- Update and size are most important
+	- People want to know more about the file than „just“ the infos accessible with the dots (slider)
+	- Is not quite convinced about the dots
+	- The interface must have a way to get more details (Mathieu: combine different update infos with these details)
+	- Also mentions the possibility to add screenshots (as e.g. in an app store) 
+	- Lightbox / Overlay
+- Suggest to rethink sidebar since the table of contents is heavily in use and needs to be accessible with one click
+	- Reading list
+		- Suggests to add the favicon (logos) of the content source as well
+		- Case: Link has been added to reading list, but content is not available anymore (Robin will think about this)
+- Work on settings menu (next on the menu for Robin)
+- Emmanuel asks for feedback for the iOS app on Github (Robin will do that this week)
+
 ## 2018-04-27 | Design Update
 Hi everyone
 
