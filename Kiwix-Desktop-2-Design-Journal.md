@@ -2,9 +2,9 @@
 ## About this document
 This document is work in progress and will be updated regularly. I’ll try to keep these notes as comprehensible as possible but it might occur that context might miss here and there.
 
-## 2018-05-07 | Design Feedback Call with Emmanuel and Mathieu
+## 2018-05-07 | Design Feedback Call with Emmanuel and Matthieu
 
-Mathieu: 
+Matthieu: 
 	- Library Feedback:
 		- Filter for downloading ZIM
 		- Enough distinction with 2 buttons (change of color probably not necessary, +1 by Emmanuel)
@@ -26,7 +26,7 @@ Emmanuel:
 	- Update and size are most important
 	- People want to know more about the file than „just“ the infos accessible with the dots (slider)
 	- Is not quite convinced about the dots
-	- The interface must have a way to get more details (Mathieu: combine different update infos with these details)
+	- The interface must have a way to get more details (Matthieu: combine different update infos with these details)
 	- Also mentions the possibility to add screenshots (as e.g. in an app store) 
 	- Lightbox / Overlay
 - Suggest to rethink sidebar since the table of contents is heavily in use and needs to be accessible with one click
@@ -85,7 +85,7 @@ Here’s the weekly Kiwix Desktop 2 Design Update. I’ve been intensively worki
 - The update indicator works similar to the „Download“ functionality explained in „Download and open books“: once clicked, the button appearance changes to display status of the update. Also, the app’s toolbar displays the current status of the download.
 - Once updated, the book’s meta info „Latest Update“ displays the latest update date, in this case (27 Apr 2018)
 
-- [ ] Todo (Robin): Design a notification system (native notifications on Windows or Linux?) for the user that informs about a finished download? Question @Mathieu: Is it possible to use the native notification system on Windows? Does something like that exist on Linux too and could we use it?
+- [ ] Todo (Robin): Design a notification system (native notifications on Windows or Linux?) for the user that informs about a finished download? Question @Matthieu: Is it possible to use the native notification system on Windows? Does something like that exist on Linux too and could we use it?
 - [ ] Question @Team: I’m not quite sure yet how extensions will  completely work yet but I envision a similar process as for the updates. Do you see any obstacles in treating extensions similar to updates? (from a design perspective, not technical)
 
 [**Book item information architecture**](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126311) (InVision Screen # 21-23)
