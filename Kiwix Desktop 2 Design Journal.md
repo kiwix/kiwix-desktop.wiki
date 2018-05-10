@@ -2,6 +2,39 @@
 ## About this document
 This document is work in progress and will be updated regularly. I’ll try to keep these notes as comprehensible as possible but it might occur that context might miss here and there.
 
+## 2018-05-09 | Reading Design Review
+### Updates
+- Worked on the library concept before I was heading to vacation 2 weeks ago, check out the Kiwix design journal on Github for details: https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Journal
+- Updated visuals can still be found here: https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/292693472
+- Working on settings, table of contents and reading list this week
+
+### Design Critique
+- Rita:
+	- Sidebar 
+		- Separate reading lists and TOC functionality
+		- Reading lists as a side panel that overlays content, It’s likely to be closed after usage, or maybe auto close it after a link has been s
+		- Table of contents as side panel that pushes content aside in a responsive way. Mentions the app „Overdrive“ as an example.
+	- Library
+		- Terminology: Instead of the label „Update“, use „Newer version available“
+		- What happens to the old file when the update has been done? After discussing this in the call it’d probably makes sense to incorporate this into the app’s notification system. This could be done e.g. in the form of a dialog that notifies users once the update has been downloaded. It’ll then ask users if they’d like to keep the old file or not.
+		- Further ressources
+			- Points to user research that has been done for the [Android app](https://www.mediawiki.org/wiki/Wikimedia_Apps/Offline_support/V1_User_research) 
+			- Here’s a deck which has some [Offline Library screenshots ](https://docs.google.com/presentation/d/1UvYiku-MmiteFrpxDQXAQEWcWDT_yDPghrbm30eUebk/edit#slide=id.g2565071d5b_0_74)that I mentioned in the meeting
+
+- Carolyn: 
+	- TOC / Search
+		- Suggests to connect search and table of contents. E.g. when an in page search is being performed, the table of contents will also highlight where in the page that result is listed.
+	- Mentions the app „Test Flight“ as an example for release notes and different builds
+	- Questions the camera icon and suggests to go with iconography for an (frame with mountains) than a camera. Robin comments: we’ll probably get rid of the icon completely and use a different pattern to download multiple versions of a ZIM file
+
+## 2018-05-08 | Kiwix Weekly Call
+- Updated [Design Journal](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Journal) with notes from the meeting yesterday with Emmanuel and Mathieu
+- This week:
+	- Will update concept / screens according to what we’ve discussed yesterday
+	- Going to work on settings and menu this week
+	- Leave Feedback for iOS app
+	- Contract from Fred
+
 ## 2018-05-07 | Design Feedback Call with Emmanuel and Mathieu
 
 Mathieu: 
@@ -107,14 +140,14 @@ Thanks,
 Robin
 
 ## 2018-04-25 | Reading Design Review
-**Updates**
+### Updates
 - Refined search and filter concept: https://wikimedia.invisionapp.com/d/main/#/projects/prototypes/14005283
 - Regularly updated design concept and journal on Github: 
 	- https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Concept
 	- https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Journal
 	- Robin on vacation next week
 		
-**Design critique**
+### Design critique
 Kiwix Library Terminology and Iconography
 - Est. time required: 10 min
 - Type of work being shared: In-process mocks
