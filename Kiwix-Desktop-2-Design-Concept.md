@@ -1,7 +1,7 @@
 # Kiwix Desktop 2 Design Concept
 ## About this document
 Please be aware that this document is work in progress and will be updated regularly.
-s
+
 ## Minimum Viable Product (MVP)
 ### General
 - If the application is closed with a book open, it should reopen with the last  book opened
