@@ -8,7 +8,7 @@ Hi everyone, here’s the promised update for this week!
 **Changelog**
 
 - Library
-	- Removed functionality to switch the view in the library (list view | grid view). The focus should be on a default view in the MVP and done right. Emmanuel, Mathieu and Robin agreed to this. Visuals and concept paper have been updated accordingly. However, the list view has been added as 
+	- Removed functionality to switch the view in the library (list view | grid view). The focus should be on a default view in the MVP and done right. Emmanuel, Mathieu and Robin agreed to this. Visuals and concept paper have been updated accordingly. However, the list view has been added to the „Future / Feature ideas“ section.
 	- Changed offline content button style from black to the already existing blue (#36c) for consistency. After discussions with Kiwix, labeling it differently (Download / Open) is enough distinction, different colors would only confuse
 	- [Detail page for library items](https://wikimedia.invisionapp.com/d/main/#/console/14005283/297620877/preview)
 		- Provides extended information about a file
