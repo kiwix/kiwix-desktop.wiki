@@ -2,6 +2,100 @@
 ## About this document
 This document is work in progress and will be updated regularly. I’ll try to keep these notes as comprehensible as possible but it might occur that context might miss here and there.
 
+## 2018-05-20 | Design Update
+Hi everyone, here’s the promised update for this week!
+
+**Changelog**
+
+- Library
+	- Removed functionality to switch the view in the library (list view | grid view). The focus should be on a default view in the MVP and done right. Emmanuel, Mathieu and Robin agreed to this. Visuals and concept paper have been updated accordingly. However, the list view has been added as 
+	- Changed offline content button style from black to the already existing blue (#36c) for consistency. After discussions with Kiwix, labeling it differently (Download / Open) is enough distinction, different colors would only confuse
+	- [Detail page for library items](https://wikimedia.invisionapp.com/d/main/#/console/14005283/297620877/preview)
+		- Provides extended information about a file
+		- Contains file description, release notes and meta file info
+		- The detail page serves as an intermediate step for updates as well. Before an update is performed, the detail page informs users about the update that they’re about to download.
+	- Download/updating library items
+		- Added a more sophisticated download/update indicator that features the current download speed and progress in library items and the detail page.
+		- Clicking the update button on a library item in the overview page leads users to the detail page of the newer version of the ZIM file. The detail page provides additional information about the update users intend to download. 
+		- After clicking the update button, the download indicator appears below the detail page’s call to action
+		- Users can continue to use the app while performing updates/downloads (e.g. go back to the overview with „Hide Details“)
+- Reading lists
+	- Reading lists now feature the content’s source favicon to improve recognition value and scannability
+	- Iconography has been updated to match the metaphor of reading lists (previously bookmarks)
+	- Articles can be added the same way to the reading lists as bookmarks before (via address bar after loading a page) 
+	- A blue dot next to the article title in  the reading list (sidebar) indicates that an article has been added recently. If users click on the article, the blue dot disappears
+- Table of contents
+	- Table of contents is now accessible via toolbar with one click
+- Notes about the sidebar (and icon)
+	- Both reading lists and table of contents are still part of the sidebar that can be triggered from the app’s toolbar
+	- The sidebar content has the advantage that it can be extended with features in the future. 
+	- Though it’s questionable to leave it there in it’s current state since we only have two features that are using (reading list / TOC). Up for discussion @team!
+
+[Visuals](https://wikimedia.invisionapp.com/d/main/#/console/14005283/292693472/preview) and [concept document ](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Concept) have been adapted to mirror the changes mentioned above.
+
+- Question @Mathieu: Is it possible to use the native notification system on Windows? Does something like that exist on Linux and could we use it? 
+
+One more thing: I’ll be back in Zurich for a month from next week on until the end of June.
+
+As always, feedback is much appreciated. Maybe best in this email thread to have it all in one place?
+
+Cheers,
+Robin
+
+## 2018-05-16 | Reading Design Review
+### Design critique
+- Design critique:  Kiwix Desktop 2 ZIM Detail Page
+- Est. time required: 10 min
+- Type of work being shared: In-process mocks
+- Goal(s) of critique: Visual Design Feedback
+- Comments/Notes: 
+	- Old: https://wikimedia.invisionapp.com/d/main/#/console/14005283/294126311/preview
+	- New: https://wikimedia.invisionapp.com/d/main/#/console/14005283/297528638/preview 
+	- Main question! To overlay or not? Alternatives, e.g. https://www.redbullcontentpool.com/search?q=Big%20Wave%20Surfing&facet:mediaType=Photo
+
+### Feedback
+- Rita: 
+	- Mentions double heading in detail page (logo and title)
+	- Move „Media type“ meta information higher up to make it more distinctive from similar content (e.g. Wikipedia with images, Wikipedia without images)
+	- Make it possible to switch to related variants of a ZIM file from the detail page
+	- Also, list different languages of the same file
+	- Mentions the Wikipedia Android app which has a setting to download only when in WiFi
+- Carolyn
+	- Suggests to check E-Commerce websites for the overview to detail page transition
+	- Mentions example from https://www.jcrew.com/r/search/?N=16+10002&Npge=1&Nrpp=60&Nloc=en&intcmp=newHP_3up_sale_m_shirts where hovering over an image shows 'quick shop' which then brings up a popover
+	- Mentions the app „Overdrive“ as an example to look at
+	- Suggest to explore update preferences, e.g.
+		- Auto updates
+		- Update all
+		- Update on WiFi only
+		- Update weekly
+- Nirzar
+	- Filled tile / empty tile to indicate that an item is in the library, currently the distinction is not clear enoughh
+	- Mentions possible problems for the library tile view as a default:
+		- Hard to scan
+		- Uses a lot of space
+	- Suggests to explore a list/table view that features an accordion to reveal details below an entry
+
+## 2018-05-18 | Kiwix Weekly Call
+- Still finding solutions for the feedback we’ve discussed last week, so I haven’t sent out a design update last week
+	- Mainly working
+		- On library detail page/overlay and reading lists, sneak peek: https://www.dropbox.com/s/d0u5hdawf1spzwh/library-detail-page-sneak-peek.png?dl=0
+		- On a more flexible variant system
+	- Hope to finish up with incorporating this feedback
+	- Next up: Menu/settings, in page search
+- Concept paper is up to date: https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Concept, all the things to work on are there
+- Questions
+	- Should it be possible to link to a ZIM detail page?
+		- Emmanuel:
+			- Mentions the server feature, where a URL can be shared
+			- [ ] Todo (Robin): Think about ways to make this feature more user friendly, a share link the toolbar? Article related links?
+		- Mathieu: Stop sharing should also be considered in the concept
+	- Are updates incremental or a complete new file?
+		- Emmanuel/Mathieu: Updates are not incremental, it’s a new version of the file
+	- Should the Kiwix allow, or make it possible to have two versions of one file in your library?
+		- Emmanuel/Mathieu: It should be possible to have two versions, but the main use case is to only show the most recent file and delete the old one once it’s downloaded. *Comment from Robin:* notification system once a file is downloaded and dialog what to do with the old file.
+	- [ ] Todo (Robin): Design Kiwix app icon (Windows)
+	
 ## 2018-05-09 | Reading Design Review
 ### Updates
 - Worked on the library concept before I was heading to vacation 2 weeks ago, check out the Kiwix design journal on Github for details: https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Journal
@@ -36,7 +130,6 @@ This document is work in progress and will be updated regularly. I’ll try to k
 	- Contract from Fred
 
 ## 2018-05-07 | Design Feedback Call with Emmanuel and Mathieu
-
 Mathieu: 
 	- Library Feedback:
 		- Filter for downloading ZIM
@@ -101,7 +194,8 @@ Here’s the weekly Kiwix Desktop 2 Design Update. I’ve been intensively worki
 
 - [ ] Todo (Robin): Design of the language and category dropdown. It will work/look similarly to book filter in the toolbar. Goal is to design „1 standard dropdown style to rule them all“, so we don’t have to develop multiple variations of it.
 - [ ] Question @Team: Do we need a list view of the books? I’ve added the iconography for list view to the mockups. I suggest to not go down that path for the first version but if you think Kiwix users might miss it, please intervene.
-- [ ] Question @Team: What would best fit as a default view once the Kiwix Library has been accessed (Newest book? A-Z? Curated content à la app store (e.g. with a featured section)
+- [ ] Question @Team: What would best fit as a default view once the Kiwix Library has been accessed (Newest book? A-Z? Curated content à la app store (e.g. with a featured section) > Emmanuel: OS language should be detected, if not language selection set. Otherwise I would put the most popular one... but we do not have these numbers server side. So, I would said alphabetically... it is not good, but I have nothing better.
+
 
 [**Download and open books**](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126314) (InVision Screen # 14-17)
 
