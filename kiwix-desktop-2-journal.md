@@ -2,6 +2,147 @@
 ## About this document
 This document is work in progress and will be updated regularly. I’ll try to keep these notes as comprehensible as possible but it might occur that context might miss here and there.
 
+## 2018-05-29 | Design Update
+Hi all
+
+Though we already talked about a few things yesterday, here’s a quick update of what I was working on last week ([journal](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-journal) and [concept](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Concept) are updated as well).
+
+Talk to you soon,  
+Robin
+
+---
+
+**Changelog**
+
+Sidebar
+
+- Reversed order of sidebar navigation to make the Table of contents accessible with one click.
+- In page search (search in article)
+	- TOC sidebar includes the in page search
+		- It can be opened with the keyboard shortcut *Ctrl F*
+		- Table of contents highlights where search results are found
+		- Previous / next is accessible via buttons in the sidebar or with the keyboard shortcuts *Ctrl G* (next) or *Ctrl Shift G* (previous)
+
+Menu
+
+- The Kiwix browser menu is accessible via „More“ icon (three dots) in the toolbar
+- If there’s not enough screen estate, e.g. a viewport of 1024px and below, the toolbar shortcuts are accessible in the menu (Example on InVision: Full screen, Share with nearby computer, Random article, Print)
+- Below these toolbar shortcuts, a classic Windows menu can be found
+- Here’s the reworked menu structure w/ corresponding keyboard shortcuts:
+	- Full screen [icon] *F11*
+	- Share with nearby computer [icon] *Ctrl I*
+	- Random article [icon] *Ctrl R*
+	- Print [icon] *Ctrl P*
+	- File *F when menu is open*
+		- New tab *Ctrl T*
+		- New window *Ctrl N*
+		- Close tab *Ctrl W*
+		- Close window *Ctrl Shift W*
+		- Reopen closed tab *Ctrl Shift T*
+		- Browse library [icon] *Ctrl E*
+		- Open file *Ctrl O*
+		- Recently open 
+			- Displays a list of recently opened files
+		- Save page as ... *Ctrl S*
+		- Print *Ctrl P*
+			- Unified „Print“ and „Print to PDF“ since this is handled by system dialog
+		- Exit *Ctrl Shift Q*
+	- Edit *E when menu is open*
+		- Search articles *Ctrl L*
+		- Search library *Ctrl Shift L*
+		- ~~Search~~ Find in page *Ctrl F*
+			- Find next *Ctrl G*
+			- Find previous *Ctrl Shift G*
+		- Copy *Ctrl C*
+		- Select all *Ctrl A*
+		- ~~Preferences~~
+			- Moved to quick access in menu and renamed it to „Settings“
+	- View *V when menu is open*
+		- Enter/Exit full screen [icon] *F11* 
+		- Show/Hide sidebar [icon] *Ctrl Shift L*
+		- Show/Hide table of contents sidebar [icon] *Ctrl Shift 1*
+		- Show/Hide reading list sidebar [icon] *Ctrl Shift 2*
+		- Zoom
+			- Zoom in *Ctrl +*
+			- Zoom out *Ctrl –*
+			- Actual size *Ctrl 0*
+		- ~~Tabs~~
+			- Removed, tab bar is always shown
+		- ~~Status bar~~
+			- Removed, status bar is unnecessary
+		- ~~Language~~
+			- Moved to preferences, system language is used by default
+		- ~~Skin~~
+			- Deprecated, night/dark mode possible in a future version
+		- ~~Inverted colors~~
+			- Deprecated, night/dark mode possible in a future version
+	- Tools
+		- ~~Random article~~
+			- Moved to quick access in menu
+		- ~~Server~~
+			- Now called share and moved to quick access in menu
+		- Launch indexing
+		- Integrity check
+		- Purge history
+	- Help
+		- Help (F1)
+		- Feedback
+		- Report a bug
+		- Request a feature
+		- About Kiwix
+	- Settings [icon] *F12*
+	- Exit [icon] *Ctrl Shift Q* 
+
+---
+
+**Next up**
+
+- Evaluate feedback from the design call with the Kiwix team (2018-05-27), which includes:
+	- Mathieu
+		- Suggested behavior for pinned tabs to save space in the tab bar: Open tabs in normal width, once users switch to another tab, the Kiwix library tab resizes to the size of a pinned tab (only the icon visible)
+			- Robin 
+				- Flags a possible problem with the suggestion: users loose orientation when tab size is modified and other open tabs lose their position. 
+				- Explains the foreseen behavior: Kiwix library tab can be pinned by the user. Similar to the behavior of pinned tabs in common web browsers, the choice will be remembered (also when restarting Kiwix)
+	- Emmanuel
+		- Kiwix library related and open questions should be addressed before development starts
+		- Would like to see the article search results page next
+	- Stéphane
+		- Make the update button more obvious
+		- Detail page: It makes sense to show alternative versions of a file on the detail page (Intro only, Text, Text + Images, Audio)
+- Continue to work on open issues, according to the [concept document](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Concept)
+
+## 2018-05-28 | Design Call w/ Emmanuel & Mathieu
+- Mathieu
+	- Suggested behavior for pinned tabs to save space in the tab bar: Open tabs in normal width, once users switch to another tab, the Kiwix library tab resizes to the size of a pinned tab (only the icon visible)
+		- Robin 
+			- Dlags a possible problem with the suggestion: users loose orientation when tab size is modified and other open tabs lose their position. 
+			- Explains the foreseen behavior: Kiwix library tab can be pinned by the user. Similar to the behavior of pinned tabs in common web browsers, the choice will be remembered (also when restarting Kiwix)
+- Emmanuel
+	- Kiwix library related and open questions should be addressed before development starts
+	- Would like to see the article search results page next
+- Stéphane
+	- Make the update button more obvious
+	- Detail page: It makes sense to show alternative versions of a file on the detail page (Intro only, Text, Text + Images, Audio)
+
+## 2018-05-22 | Weekly Call
+- Last week was all about updating/optimizing concept/design according to your feedback two weeks ago
+- Question @Mathieu: Is it possible to use the native notification system on Windows? Does something like that exist on Linux and could we use it?
+
+- Next up:
+	- Kiwix Icon for Windows 
+	- Kiwix iOS feedback
+	- Design Feedback from the WMF design team
+	- Settings
+	- In page search
+- Mathieu:
+	- Latest Update in the center
+- Emmanuel:
+	- Menu
+	- Sharing
+	- Full Screen
+	- Night Mode
+- Meeting next Monday
+
 ## 2018-05-20 | Design Update
 Hi everyone, here’s the promised update for this week!
 
@@ -70,13 +211,13 @@ Robin
 		- Update on WiFi only
 		- Update weekly
 - Nirzar
-	- Filled tile / empty tile to indicate that an item is in the library, currently the distinction is not clear enoughh
+	- Filled tile / empty tile to indicate that an item is in the library, currently the distinction is not clear enough
 	- Mentions possible problems for the library tile view as a default:
 		- Hard to scan
 		- Uses a lot of space
 	- Suggests to explore a list/table view that features an accordion to reveal details below an entry
 
-## 2018-05-18 | Kiwix Weekly Call
+## 2018-05-18 | Weekly Call
 - Still finding solutions for the feedback we’ve discussed last week, so I haven’t sent out a design update last week
 	- Mainly working
 		- On library detail page/overlay and reading lists, sneak peek: https://www.dropbox.com/s/d0u5hdawf1spzwh/library-detail-page-sneak-peek.png?dl=0
@@ -121,7 +262,7 @@ Robin
 	- Mentions the app „Test Flight“ as an example for release notes and different builds
 	- Questions the camera icon and suggests to go with iconography for an (frame with mountains) than a camera. Robin comments: we’ll probably get rid of the icon completely and use a different pattern to download multiple versions of a ZIM file
 
-## 2018-05-08 | Kiwix Weekly Call
+## 2018-05-08 | Weekly Call
 - Updated [Design Journal](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Journal) with notes from the meeting yesterday with Emmanuel and Mathieu
 - This week:
 	- Will update concept / screens according to what we’ve discussed yesterday
@@ -256,7 +397,7 @@ Kiwix Library Terminology and Iconography
 		- Filter Feedback: „All | Local“ instead of „All“ | „Online“ | „Local“ 
 	- Rita: Library icon could be a bit more "library style", have a look at Firefox library icon
 
-## 2018-04-24 | Kiwix Weekly Call 
+## 2018-04-24 | Weekly Call 
 - Updated the screens on InVision. It also incorporates feedback from design review at the foundation last week 
 	- https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Design-Journal
 	- The updates include
