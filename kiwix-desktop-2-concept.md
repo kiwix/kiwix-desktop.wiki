@@ -199,19 +199,17 @@ Please be aware that this document is work in progress and will be updated regul
 		- Contains file description, release notes, meta file info and the option to remove files from the local library
 
 #### [Download and open books](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126314) (InVision Screen # 14-17)
-- Books can be downloaded by clicking the blue download button
-- Once clicked, a download status indicator appears below the clicked button. It features the current download speed and progress in library items and the detail page.
+- Books can be downloaded by clicking the blue download link
+- Once clicked, a download status indicator appears below the clicked button. It features the current download progress.
 - To also indicate that a book is currently downloaded, an icon with the download status is added to the main toolbar of the app. This makes sure that users are informed about an ongoing download in all views of the app. A click on that icon takes the user to the Kiwix library tab which lists books that are currently downloaded first.
 - „Open“ opens the home page of the book in a new tab next the „Kiwix library“ tab and adds a book specific filter to the article search in the app’s toolbar. The user assumption here is that once a user decides to open a specific book, the search should only display results from within the book. The filter in the toolbar however, can be reset at any time
 
-- [x] Question @Team: Create separate downloads page to view history of downloads? (e.g. in Chrome `chrome://downloads/
-
 #### [Updating / extending books](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126321) (InVision Screen # 18-20)
-- If a book update is available: an „Update“ indicator appears on the top right of a book item
-- Clicking the update button on a library item on the overview page leads users to the detail page of the newer version of the ZIM file. The detail page provides additional information about the update users intend to download.
-- After clicking the update button, the download indicator appears below the detail page’s call to action
-- Users can continue to use the app while performing updates/downloads (e.g. go back to the overview with „Hide Details“) 
-- Once updated, the book’s meta info „Latest Update“ displays the latest update date, in this case
+- If a book update is available: an „Update“ section appears in the sidebar
+- The „Update“ section in the sidebar features a „notification“ bubble that shows how many updates are available
+- After clicking the update button, the download indicator appears
+- Users can continue to use the app while performing updates/downloads
+- Once updated, the book’s meta info „Date“ displays the latest update date
 
 - [ ] Todo (Robin): Design a notification system (use native notifications on Windows or Linux?) for the user that informs about a finished download and  a dialog that asks if the old version of the file should be kept or not. Use native notification system on Windows/Linux for this functionality as far as possible.
 
