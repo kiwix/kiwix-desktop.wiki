@@ -1,6 +1,31 @@
 # Kiwix Desktop 2 Design Journal
 ## About this document
-This document is work in progress and will be updated regularly. I’ll try to keep these notes as comprehensible as possible but it might occur that context might miss here and there.
+This document is work in progress and will be updated regularly. I’ll try to keep these notes as comprehensible as possible but it might occur that context might be missing here and there.
+
+## 2018-05-30 | Reading Design Review
+- Design critique:  Kiwix Desktop 2 Menu
+- Est. time required: 10 min
+- Type of work being shared: Visual design
+- Goal(s) of critique:  Conceptual/visual design feedback
+- Comments/Notes: 
+	- [Visuals](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/299661181)
+	- [Menu Structure](https://github.com/kiwix/kiwix-desktop/wiki/kiwix-desktop-2-concept)
+
+Rita:
+- Alignment of the menu icon (three dots) and the icons in the menu could be improved. Suggests to vertically and horizontally align them
+- Questions the positioning of the menu icon, should be more to the right? E.g. as in Firefox or Chrome
+- Sidebar
+	- Mentions that the sidebar element is currently unclear and positioning is confusing
+		- Shows a sketch where the sidebar icon is positioned on the left side of the tab bar (the first element). Robin mentions that it could potentially be confused as a pinned tab when positioned there 
+	- Main sidebar critique point is that a global element (Reading lists and a content agnostic element (Table of contents) are grouped together in the sidebar
+	- Also shows a Wikipedia iOS in progress mockup where the table of contents is positioned on the left of the Wikipedia article
+
+Pam:
+- Mentions that the filter and menu icon could be confused by some users
+- Is used that window actions (minimize, maximize, close) are on a separate level
+- Agrees with Rita to position menu button on the right side of the screen
+- Suggests to restructure the toolbar icon order, e.g. grouping the library and the sidebar icon together
+- Would appreciate if the table of contents sidebar would have a label that says „Table of Contents“ somewhere, since the icon is not 100% recognizable
 
 ## 2018-05-29 | Design Update
 Hi all
