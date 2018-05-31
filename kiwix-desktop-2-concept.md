@@ -177,29 +177,26 @@ Please be aware that this document is work in progress and will be updated regul
 
 ### Library
 #### [How to navigate to, browse and search the library](https://wikimedia.invisionapp.com/d/main#/console/14005283/294126319/preview) (InVision Screen # 12-13)
-- As in Kiwix Desktop 1, users can access the library via the library icon the toolbar
-- It’s a shortcut and opens a new tab that is called „Kiwix Library“
+- As in Kiwix Desktop 1, users can access the library via library icon the toolbar
+- It’s a shortcut and opens a new tab that is called „Kiwix library“
 - The tab will initially open as a first tab but can be moved to a different position by users.
 - To avoid cluttering the interface: if users clicks the library icon in the toolbar and the „Kiwix Library“ tab has been opened before, it redirects users to the tab that’s already open
-- Default view prioritization: 1) Ongoing book downloads / updates 2) Local books 3) Online books that can be downloaded
+- Default view prioritization: 1) Local books 2) Online books
 - Book search:
-	- The search functionality is straight forward, typing a term updates the grid view below with matching results (no auto suggestion to keep this simple)
+	- The search functionality is straight forward, typing a term updates the list view below with matching results (no auto suggestion to keep this simple)
 	- The search includes matches from local and online books
 	- Local books get listed first when the search term matches
 - Book filters:
-	- Most important filters can be set on the right side of the library search.
-	- All | Local: „All“ displays online and offline books, „Local“ only displays books that have been downloaded before
-	- Language: After choosing a language (or multiple languages), the book results view us updated and only shows results from the selected language(s)
-	- Media type: Provides an option to filter by media type (text, picture, audio, video). By default, it searches all media type. Allows multiple filters/selections
-	- Categories: Similar to the Kiwix iOS app: Content can be sorted by category, e.g. Wikipedia, Wikivoyage, Wikibooks, etc., multiple categories can be set here
-- Sort By: Lets users sort by Name, File size and Release date. Default setting: Release date
-- [Detail page for library items](https://wikimedia.invisionapp.com/d/main/#/console/14005283/297620877/preview)
-	- Provides extended information about a file
-	- Contains file description, release notes and meta file info
-	- The detail page serves as an intermediate step for updates as well. Before an update is performed, the detail page informs users about the update that they’re about to download.
-	- The detail page also features the option to remove books from the local library
-
-- [ ] Todo (Robin): Design of the language and category filter dropdown. It will work/look similarly to book filter in the toolbar. Goal is to design „1 standard dropdown style to rule them all“, so we don’t have to develop multiple variations of it.
+	- Filters can be set on the left side of the library search
+	- All files | Local files: „All files“ displays online and offline books, „Local files“ only displays books that have been downloaded before
+	- Browse by category: Content can be filtered by category, e.g. Wikipedia. Results view on the right is updated once a category is selected. By default, all categories are searched.
+	- Language: After choosing a language, results view on the right is updated and only shows results from the selected language
+	- Content type: Provides an option to filter by media type (text, picture, audio, video). By default, it searches all media type. Allows multiple active filters.
+- Results table header consists of File name, Size, Date and Content type. By default, the view is sorted by date. Once a search term is entered, it sorted by name/relevancy.
+- [Detail option for library items](https://wikimedia.invisionapp.com/d/main/#/console/14005283/297620877/preview)
+	- Users can access details of a file by clicking on an item (UI: accordion)
+	- The details view provides extended information about a file
+		- Contains file description, release notes, meta file info and the option to remove files from the local library
 
 #### [Download and open books](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126314) (InVision Screen # 14-17)
 - Books can be downloaded by clicking the blue download button
