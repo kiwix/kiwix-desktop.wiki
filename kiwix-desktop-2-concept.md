@@ -170,10 +170,7 @@ Please be aware that this document is work in progress and will be updated regul
 
 ### Library
 #### [How to navigate to, browse and search the library](https://wikimedia.invisionapp.com/d/main#/console/14005283/294126319/preview) (InVision Screen # 12-13)
-- As in Kiwix Desktop 1, users can access the library via library icon the toolbar
-- It’s a shortcut and opens a new tab that is called „Kiwix library“
-- The tab will initially open as a first tab but can be moved to a different position by users.
-- To avoid cluttering the interface: if users clicks the library icon in the toolbar and the „Kiwix Library“ tab has been opened before, it redirects users to the tab that’s already open
+- Users can access the Kiwix library via permanent tab in the tab bar
 - Default view prioritization: 1) Local books 2) Online books
 - Book search:
 	- The search functionality is straight forward, typing a term updates the list view below with matching results (no auto suggestion to keep this simple)
@@ -207,7 +204,8 @@ Please be aware that this document is work in progress and will be updated regul
 - [ ] Todo (Robin): Design a notification system (use native notifications on Windows or Linux?) for the user that informs about a finished download and  a dialog that asks if the old version of the file should be kept or not. Use native notification system on Windows/Linux for this functionality as far as possible.
 
 ### Start server / sharing
-- Currently positioned in the toolbar as „Share with nearby computers“ (W.I.P.)
+- Currently positioned in the menu as „Share with nearby computers“ (W.I.P.)
+
 - [ ] Todo (Robin): Study old functionality and think about ways to make the feature more user friendly
 
 ### Settings
