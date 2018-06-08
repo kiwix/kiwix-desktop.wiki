@@ -2,7 +2,7 @@
 ## About this document
 Please be aware that this document is work in progress and will be updated regularly.
 
-## Minimum Viable Product (MVP)
+## Minimum viable product (MVP)
 ### General
 - If the application is closed with a book open, it should reopen with the last  book opened
 
@@ -13,7 +13,7 @@ Please be aware that this document is work in progress and will be updated regul
 
 ### Design
 - Layout grid: Based on a 1024px to make it as accessible as possible
-- Baseline grid: Design bases on an 8px baseline grid
+- Baseline grid: Design bases on a 8px baseline
 - Design approach: Smallest resolution first (similar to mobile first): if it works on smaller screens it works on bigger screens as well
 - App design is constantly being tested in low resolutions (Tool: SwitchResX)
 - Base Font Size (16px)
@@ -36,7 +36,6 @@ Please be aware that this document is work in progress and will be updated regul
 - Move tabs (e.g. with Ctrl Alt + Arrow Left/Right)
 
 - [ ] Todo (Robin): Loading indicator in tab (spinner)
-- [ ] Todo (Robin): Sticky tabs design
 - [ ] Todo (Robin): Empty Tab State design
 - [ ] Todo (Robin): Usage of Language 639-1 ISO Codes to recognize tabs from a certain source (currently applied when opening a book from the library)
 
@@ -44,24 +43,21 @@ Please be aware that this document is work in progress and will be updated regul
 - Contents
 	- Show the previous page
 	- Show the next page
-	- Show/hide sidebar
-	- Open library
+	- Reading lists
+	- Menu bar icon (see chapter „Menu“)
 	- Full screen mode (show/hide toolbar)
 		- If toolbar is hidden, it reveals the toolbar on mouse over (similar to Google Chrome’s behavior)
-		- The tab bar stays visible all the time (also in full screen)
-	- Share with nearby computer
-	- Random article
-	- Print
-	- Zoom in / Zoom out (increase / decrease) text size
-	- Menu
-		- If there’s not enough screen estate (e.g. a viewport of 1024px and below), the toolbar shortcuts are accessible in the menu
+
+### Full screen mode
+- Full screen mode can be entered by clicking the icon in the toolbar (top right)
+- It completely hides the Kiwix browser
+- Users can exit the full screen mode by hovering to the top of the screen or by pressing the keyboard shortcut (*F12* on Windows)
+- [ ] Question @Mathieu: Since Windows doesn’t feature a „real full screen mode“, I’ve positioned the Kiwix full screen icon between the standard „window management“ features on the top right (between minimize and maximize on Windows). Is that technically possible? From a structural point of view, it’s the most logical positioning.
 
 ### Menu
 - The Kiwix browser menu is accessible via „Menu“ icon (three dots) in the toolbar
-- If there’s not enough screen estate (e.g. a viewport of 1024px and below) the toolbar shortcuts are accessible in the menu
 - Below these toolbar shortcuts, a classic Windows menu can be found
 - Menu information architecture and corresponding keyboard shortcuts:
-	- Full screen [icon] *F11*
 	- Share with nearby computer [icon] *Ctrl I*
 	- Random article [icon] *Ctrl R*
 	- Print [icon] *Ctrl P*
@@ -125,55 +121,52 @@ Please be aware that this document is work in progress and will be updated regul
 	- Settings [icon] *F12*
 	- Exit [icon] *Ctrl Shift Q* 
 
-### Sidebar
-- Pushes content aside in a responsive way
-- Currently contains reading lists and table of contents
-- Both reading lists and table of contents are part of the sidebar that can be triggered from the app’s toolbar
-- The sidebar content has the advantage that it can be extended with features in the future. 
-
 ### Table of contents
-- The table of contents can be accessed by clicking its dedicated icon in the toolbar or via the sidebar
+- The table of contents can be accessed by the left area within an article
+- Scrolling down the article updates and animates the TOC indicator on the left (displays current chapter and is highlighted in bold)
 - Once an item has been clicked in the table of content, the article page on the right scrolls to the corresponding position
+- The TOC can be hidden again via „Hide“ button
 - In page search (search in article)
 	- TOC sidebar includes the in page search
 		- It can be opened with the keyboard shortcut *Ctrl F*
 		- Table of contents highlights where search results are found
 		- Previous / next is accessible via buttons in the sidebar or with the keyboard shortcuts *Ctrl G* (next) or *Ctrl Shift G* (previous)
 
-### Reading lists
+### Reading list
+- The reading list can be accessed by clicking its dedicated icon in the toolbar
 - Reading lists provide basic functionality to save/favorite/bookmark articles
 - A reading list icon appears as soon as an article has been fully loaded. It replaces the search icon (magnifier glass) on the left side of the address bar
 - The current page can be favorited with the reading list icon in the address bar
-- A filled reading list icon (black) indicates that an article has been added previously to the reading list. If it hasn’t been added previously, the icon is filled white (default),
-- Articles that have been added to the reading list area accessible via the sidebar
+- A filled reading list icon (black) in the address bar indicates that an article has been added previously to the reading list. If it hasn’t been added previously, the icon is filled white (default),
+- Articles that have been added to the reading list area accessible via sidebar
 - The reading list in the sidebar shows the most recently added articles first and lets users filter the list
-- A blue dot next to the article title in  the reading list (sidebar) indicates that an article has been added recently. If users click on an article, a tab with the page opens and the blue dot disappears
+- A blue dot next to the article title in the reading list (sidebar) indicates that an article has been added recently. If users click on an article, a tab with the page opens and the blue dot disappears
+- The reading list can be hidden again via „Hide“ button or by pressing the icon in the toolbar
 
 - [ ] Todo (Robin): Provide design for reading list item where the source (ZIM file) has been removed from the library)
 
-### Address bar
-#### Search
+### Search
 - Default search across all books (can be filtered) see chapter „Search Filter“
 - After typing, the address bar auto suggests relevant search results (I’ll leave the complexity of the search up to Mathieu but I’m happy to consult) here
 - Search results can be selected by mouse or keyboard and the return key takes users to the respective page
-- Kiwix search should work similar to a search engine or file search, we don’t want to bother users with settings.
-- This requires that the search experience needs to be smart and group search results
 - Searches across favorites and search history
 
 - [ ] Todo (Robin): Empty state of search field? What is displayed when there are no books added yet? What is display when the search field is clicked on? Bookmarks? Recent search? Safari displays bookmarks and frequently visited. Chrome and FF don’t use the pattern.
 - [ ] Todo (Robin): No search results, suggest to download books via media library
-- [ ] Todo (Robin): Open tabs should be listed in search bar as well
-- [ ] Todo (Robin): Design/Concept for in page search
 
-#### Filter
-- Default Search -> All books
-- Show active filter number when a filter is set
-- The goal is to find content and not bother users with settings
-- Once a filter is set, the app remembers the choice
-- If a user specifically opens a book from a library, it automatically applies the filter for that respective book. If only 1 book is selected as a search source, the interface displays the name of the book (e.g. Wikipedia EN)
+#### Search filter
+- Default search -> All books
+- If a custom search is active, e.g. when „Wikipedia EN“ is disabled as a search source, a number next to the search icon indicates how many sources are currently being searched (in the visual example: 6 active sources)
+- If only one specific source is being searched, the indicator next to the icon displays the source’s full name (in the visual example: „Wikipedia EN“)
+- If a user specifically opens a book from the library, it automatically applies the filter for that respective book. It’s displayed in the address bar at the top
+- Once a specific search filter is set, the app remembers the choice
 
-- [ ] Todo (Robin): Enhance filter dropdown with find functionality
-- [ ] Todo (Robin): Add possibility to quickly remove a filter in the search bar (e.g. with an „x“ to reset)
+- [ ] Todo (Robin): Add possibility to quickly remove a filter in search bar (e.g. with an „x“ to reset)
+
+#### Search results page
+- Typing a search term in the address bar and hitting enter (without selecting an entry from the search suggestions) takes users to a dedicated search page. 
+- It currently consists of a sidebar element that lets users filter results by category and language
+- Not sure if it’s necessary due to the fact the app runs offline and will pretty quick: The designs feature [lazy loading](https://en.wikipedia.org/wiki/Lazy_loading) (load as users scroll) to reveal results quicker
 
 ### Library
 #### [How to navigate to, browse and search the library](https://wikimedia.invisionapp.com/d/main#/console/14005283/294126319/preview) (InVision Screen # 12-13)
@@ -234,7 +227,8 @@ Please be aware that this document is work in progress and will be updated regul
 		- Reading list items
 		- Table of contents
 - Introduce ratings for contents in „store“
-- Reading mode, similar to Safari?
+- Page previews, similar to Desktop Safari
+- Reading mode, similar to Safari
 - Enhanced filter capabilities
 - Customizable toolbar, possibly featuring an icon for
 	- History

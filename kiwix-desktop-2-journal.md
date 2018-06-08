@@ -2,14 +2,93 @@
 ## About this document
 This document is work in progress and will be updated regularly. I’ll try to keep these notes as comprehensible as possible but it might occur that context might be missing here and there.
 
+## 2018-06-08 | Design Update
+Hi all
+
+I’ve been adding and fine tuning several parts of the [Kiwix Desktop 2 visuals](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/302029708). I was able to get quite some things done, here’s the **changelog**:
+
+**Search results page**
+
+- Added designs for the [search results page](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/301783616)
+- It’s straight forward: Typing a search term in the address bar and hitting enter (without selecting an entry from the search suggestions) takes users to a dedicated search page. 
+- It currently consists of a sidebar element that lets users filter results by category and language
+- Not sure if it’s necessary due to the fact the app runs offline and will pretty quick: The designs feature [lazy loading](https://en.wikipedia.org/wiki/Lazy_loading) (load as users scroll) to reveal results quicker
+  
+**Sidebar**
+
+- The sidebar concept in it’s initial state is dead. After receiving feedback from multiple sources and WMF design review, I’ve decided to explore alternatives to the sidebar.
+- Main critique point was, that the global reading list feature and the table of contents (which is content agnostic) aren’t working well together, which is valid.
+- Check out the remarks for the reading list and TOC below
+
+**Reading list**
+
+- Is now directly accessible via [icon](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/302029709) in the toolbar or Kiwix menu
+- The reading list can be hidden again via „Hide“ button
+
+**Table of contents**
+
+- Since the TOC is directly connected with the article, the position of it has been changed. [The TOC is now positioned on the left of the article itself](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/302029438).
+- Scrolling down the article [updates and animates the TOC position on the left ](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/302029439)
+- A click on the TOC list [reveals the TOC sidebar](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/302053664)
+- The TOC can be hidden again via „Hide“ button
+
+**Full Screen Mode**
+
+- Added [visuals that show how to enter the full screen mode](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/302046551)
+- Question @Mathieu: Since Windows doesn’t feature a „real full screen mode“, I’ve positioned the Kiwix full screen icon between the standard „window management“ features on the top right (between minimize and maximize on Windows). Is that technically possible? From a structural point of view, it’s the most logical positioning.
+
+**Dialogs**
+
+- Added style definitions for [app dialogs](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/300338428). The example shows the dialog after updating a ZIM file
+
+**Next up**
+
+- [ ] Share feature concept
+- [ ] Help page
+- [ ] Settings page
+- [ ] Going to think about ways to include a donate link into the app
+
+As always, any feedback is highly appreciated. Enjoy your weekends!
+  
+Thanks,
+Robin
+
+## 2018-06-06 | Reading Design Review
+**Update**
+- Development in progress
+- Library redesigned (see design critique)
+- Contract is ending in 3 weeks
+
+**Critique**
+- Design critique: Kiwix Desktop 2 Library
+- Est. time required: 10 min
+- Type of work being shared: Concept/Visual design
+- Goal(s) of critique: Before and After Feedback
+- Comments/Notes: 
+	- [Visuals](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/299661181)
+	- [Menu Structure](https://github.com/kiwix/kiwix-desktop/wiki/kiwix-desktop-2-concept)
+
+Alex
+- Library
+	- Mentions that the app should save the users choice, e.g. for the „Browse by category“ accordion
+	- Notices different iconography in the app’s toolbar and wonders if it could use the same as the one used in the library list
+	- Suggests to add hierarchy to the library sidebar filter (lines, section)
+General
+	- What is displayed when users open a new tab? Could be used to show local or recently viewed files/articles
+
+Rita
+- Library
+	- Wonders if it needs a separate update section in the sidebar. 
+	- Mentions that it could be integrated in local files on a file level or separate section. Robin explains that technically it’s a different file and a separate treatment solves information architectural questions.
+
 ## 2018-05-30 | Reading Design Review
-- Design critique:  Kiwix Desktop 2 Menu
+- Design critique: Kiwix Desktop 2 Menu
 - Est. time required: 10 min
 - Type of work being shared: Visual design
 - Goal(s) of critique:  Conceptual/visual design feedback
 - Comments/Notes: 
-	- [Visuals](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/299661181)
-	- [Menu Structure](https://github.com/kiwix/kiwix-desktop/wiki/kiwix-desktop-2-concept)
+	- [New Design](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/300338417)
+	- [Old Design](https://www.dropbox.com/sh/7f07pu95tkxriv0/AAAJHN1X6orHlP9OBr0XR8jQa?dl=0)
 
 Rita:
 - Alignment of the menu icon (three dots) and the icons in the menu could be improved. Suggests to vertically and horizontally align them
