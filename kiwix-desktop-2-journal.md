@@ -2,6 +2,23 @@
 ## About this document
 This document is work in progress and will be updated regularly. I’ll try to keep these notes as comprehensible as possible but it might occur that context might be missing here and there.
 
+## 2018-06-06 | Reading Design Review
+- Design critique: Kiwix Desktop 2 TOC/Reading lists
+- Est. time required: 10 min
+- Type of work being shared: Concept/Visual design
+- Goal(s) of critique: Feedback for redesign
+- Comments/Notes: 
+	- https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/302029709
+
+**Feedback**
+- Element is not very familiar to users (Alex)
+- Collapsed state should mirror design elements from the expanded state (Nirzar)
+- Add line separation from the expanded state (Carolyn)
+- On the Wikipedia iOS redesign, the position of the filled circle stays the same (Rita)
+- How useful are the numbers in the collapsed state? (Alex)
+- Use search and TOC icon in collapse state to make it more clear (Alex, Nirzar)
+- The TOC title competes with the article title (it’s currently too heavy)
+
 ## 2018-06-08 | Design Update
 Hi all
 
