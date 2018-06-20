@@ -4,12 +4,19 @@ Please be aware that this document is work in progress and will be updated regul
 
 ## Minimum viable product (MVP)
 ### General
-- If the application is closed with a book open, it should reopen with the last  book opened
+- Open/active tabs are remembered in the next launch when Kiwix quit Kiwix. Preference can be disabled in the app’s settings.
+- The app also remembers active book filters. Preference can be disabled in the app’s settings. 
+- External links within the Kiwix app open in the operating system’s default browser
 
 ### Typography
 - Typeface Choice on Windows: Segoe UI (native)
 
 - [ ] Todo (Robin): Evaluate default typeface on Linux (Ubuntu/Fedora)
+
+### Ressources
+- [Visual designs on InVision](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/292693472)
+- [Kiwix desktop 2 journal](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Journal)
+- [Kiwix app icons](https://www.dropbox.com/sh/ymmidb8gmfs1czk/AADpT8mbZnb6cuhfj1l0LF73a?dl=0)
 
 ### Design
 - Layout grid: Based on a 1024px to make it as accessible as possible
@@ -20,24 +27,14 @@ Please be aware that this document is work in progress and will be updated regul
 - Keyboard accessible
 - Click/tap targets at least 40x40px (makes it accessible for hybrid devices with touch screens)
 
-- [ ] Todo (Robin): Unify enabled state of icons. Elements to consider:
-		- Sidebar
-		- Download
-		- Library
-		- Settings
-- [ ] Todo (Robin): Design Kiwix app icon for Windows/Linux
 - [ ] Todo (Robin): Define button states
 
 ### Tabs
-- Adding Favicon to tabs, high importance to orient if multiple tabs are open
-- Define min width of tabs (Chrome as Example)
-- Show tab bar only when there are open tabs
-- Navigate with keyboard shortcuts (switch with ctrl + 1 etc.)
-- Move tabs (e.g. with Ctrl Alt + Arrow Left/Right)
-
-- [ ] Todo (Robin): Loading indicator in tab (spinner)
-- [ ] Todo (Robin): Empty Tab State design
-- [ ] Todo (Robin): Usage of Language 639-1 ISO Codes to recognize tabs from a certain source (currently applied when opening a book from the library)
+- An tab element contains of a favicon (highly important to for users to orient if multiple tabs are open), its title and an always visible close option
+- The tab bar is always visible
+- Tabs are navigable through keyboard shortcuts: *Ctrl 1 - Ctrl - 9*
+- Moving tabs is possible via keyboard shortcut: *Ctrl Alt + Arrow left/right*)
+- New tabs can be opened by clicking **+** in the tab bar or by using the keyboard shortcut: *Ctrl + T*. New tabs open with „Top articles“ by default. Top articles include reading list and frequently visited articles. Users can choose alternative behaviors for new tabs in settings. Alternatives: Open new tab s with: „Empty page“ or „Same page“.
 
 ### Toolbar
 - Contents
@@ -58,7 +55,7 @@ Please be aware that this document is work in progress and will be updated regul
 - The Kiwix browser menu is accessible via „Menu“ icon (three dots) in the toolbar
 - Below these toolbar shortcuts, a classic Windows menu can be found
 - Menu information architecture and corresponding keyboard shortcuts:
-	- Share with nearby computer [icon] *Ctrl I*
+	- Start local Kiwix server [icon] *Ctrl I*
 	- Random article [icon] *Ctrl R*
 	- Print [icon] *Ctrl P*
 	- File *F when menu is open*
@@ -69,7 +66,7 @@ Please be aware that this document is work in progress and will be updated regul
 		- Reopen closed tab *Ctrl Shift T*
 		- Browse library [icon] *Ctrl E*
 		- Open file *Ctrl O*
-		- Recently open 
+		- Open recent 
 			- Displays a list of recently opened files
 		- Save page as ... *Ctrl S*
 		- Print *Ctrl P*
@@ -119,12 +116,13 @@ Please be aware that this document is work in progress and will be updated regul
 		- Request a feature
 		- About Kiwix
 	- Settings [icon] *F12*
+	- Donate to support Kiwix [icon] *Ctrl < 3*
+		- A click on „Donate to support Kiwix“ opens up a new tab in the default web browser that leads to a Kiwix donation page. *Remark: I haven’t found a dedicated donation page for Kiwix, only the donation element in the footer on kiwix.org. I recommend to create a separate donation page to lead users there when clicking this link in the app.* 
 	- Exit [icon] *Ctrl Shift Q* 
 
 ### Table of contents
-- The table of contents can be accessed by the left area within an article
-- Scrolling down the article updates and animates the TOC indicator on the left (displays current chapter and is highlighted in bold)
-- Once an item has been clicked in the table of content, the article page on the right scrolls to the corresponding position
+- The table of contents can be accessed by clicking the bottom left icon in an article. The icon only appears when a table of contents is available.
+- Once an item has been clicked in the table of contents, the article page on the right scrolls to the corresponding position.
 - The TOC can be hidden again via „Hide“ button
 - In page search (search in article)
 	- TOC sidebar includes the in page search
@@ -151,7 +149,7 @@ Please be aware that this document is work in progress and will be updated regul
 - Search results can be selected by mouse or keyboard and the return key takes users to the respective page
 - Searches across favorites and search history
 
-- [ ] Todo (Robin): Empty state of search field? What is displayed when there are no books added yet? What is display when the search field is clicked on? Bookmarks? Recent search? Safari displays bookmarks and frequently visited. Chrome and FF don’t use the pattern.
+- [ ] Todo (Robin): Empty state of search field? What is displayed when there are no books added yet? And when the search field is clicked on? Bookmarks? Recent search? Safari displays bookmarks and frequently visited. Chrome and FF don’t use the pattern.
 - [ ] Todo (Robin): No search results, suggest to download books via media library
 
 #### Search filter
@@ -169,7 +167,7 @@ Please be aware that this document is work in progress and will be updated regul
 - Not sure if it’s necessary due to the fact the app runs offline and will pretty quick: The designs feature [lazy loading](https://en.wikipedia.org/wiki/Lazy_loading) (load as users scroll) to reveal results quicker
 
 ### Library
-#### [How to navigate to, browse and search the library](https://wikimedia.invisionapp.com/d/main#/console/14005283/294126319/preview) (InVision Screen # 12-13)
+#### How to navigate to, browse and search the library
 - Users can access the Kiwix library via permanent tab in the tab bar
 - Default view prioritization: 1) Local books 2) Online books
 - Book search:
@@ -203,13 +201,24 @@ Please be aware that this document is work in progress and will be updated regul
 
 - [ ] Todo (Robin): Design a notification system (use native notifications on Windows or Linux?) for the user that informs about a finished download and  a dialog that asks if the old version of the file should be kept or not. Use native notification system on Windows/Linux for this functionality as far as possible.
 
-### Start server / sharing
-- Currently positioned in the menu as „Share with nearby computers“ (W.I.P.)
-
-- [ ] Todo (Robin): Study old functionality and think about ways to make the feature more user friendly
+### Local Kiwix server
+- „Local Kiwix server“ can be accessed via menu in the toolbar.
+- Once clicked, a dialog appears that lets users perform a server start („Start Kiwix server“)
+- If the server is running, an indicator icon in the toolbar appears. Clicking on the icon opens the „Local Kiwix server“ dialog.
+- The URL (IP address) for the server can be copied from the read only text input field.
+- „Open in browser“ opens the URL in the system’s default browser.
+- A number input field allows to change the IP port (same functionality as in Kiwix Desktop 1)
 
 ### Settings
-- [ ] Todo (Robin): Provide design for settings page
+- Settings information architecture:
+	- UI language (default: system language) [dropdown]
+	- Content language (default: system language) [dropdown]
+	- Open web links with: (default: system browser) [dropdown]
+	- New tabs open with: (default: Top articles, options: Empty page, Same page)
+	- Remember tabs (default: checked) [checkbox]
+	- Remember book filters (default: checked) [checkbox]
+	- Font size / Zoom level (default: 100%) [dropdown]
+- To structure available options, setting groups can be introduced. It doesn’t make sense at this point since the amount of options is currently manageable. With that said, also a „Search settings“ feature could make sense as the app continues to evolve.
 
 ### Help
 - [ ] Todo (Robin): Provide design for help page
