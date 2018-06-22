@@ -17,37 +17,92 @@
 - Base Font Size (16px)
 - Keyboard accessible
 - Click/tap targets at least 40x40px (makes it accessible for hybrid devices with touch screens)
-- Typeface:
+
+
+## Typography
+### Typeface
 	- Segoe UI on Windows (all visuals are designed with Segoe UI)
 	- Ubuntu on Linux: Native on Ubuntu, [Download](https://fonts.google.com/specimen/Ubuntu), [Wikipedia](https://en.wikipedia.org/wiki/Ubuntu_(typeface))
 
-## Typography
+### Sizing
+#### H1
 
+```
+font-size: 28px;
+line-height: 40px;
+font-weight: bold;
+```
+
+#### H2
+
+```
+font-size: 24px;
+line-height: 32px;
+font-weight: bold;
+```
+
+#### H3
+```
+font-size: 20px;
+line-height: 28px;
+font-weight: bold;
+```
+
+#### H4
+```
+font-size: 16px;
+line-height: 24px;
+font-weight: bold;
+```
+
+#### Base font
+```
+font-size: 16px;
+line-height: 24px;
+font-weight: bold;
+```
+
+#### Article navigation
+font-size: 16px;
+line-height: 32px;
+
+#### Additional definitions, mainly for usage in UI
+```
+font-size: 14px;
+line-height: 20px;
+font-weight: semibold; /*improves legibility*/
+```
+
+```
+font-size: 12px;
+line-height: 18px;
+font-weight: semibold; /*improves legibility*/
+```
 
 ## Colors
 
 ``White: #ffffff;``<br />
 
-``Soft grey: #eaecf0;``<br />
+``Grey soft: #eaecf0;``<br />
 Kiwix browser interface, light separator line
 
-``Light grey: #cccccc;``<br />
+``Grey light: #cccccc;``<br />
 Border, label/placeholder disabled state, separator line
 
-``Dark grey: #666666;``<br />
+``Grey dark: #666666;``<br />
 Placeholder text, table header default state
 
-``Light blue: #d9e9ff;``<br />
+``Blue soft: #d9e9ff;``<br />
 Icon background enabled/active state, active search filter in address bar, in-page search result highlight
+
+``Blue light: #85a3e0;``<br />
+Disabled primary cta button background and border, disabled secondary cta button border
 
 ``Blue: #3366cc;``<br />
 Link, primary cta button background and border, secondary cta button border, download indicator, icon border enabled/active state, keyboard focus (2px border)
 
-``Blue bright: #447ff5;``<br />
+``Blue pop: #447ff5;``<br />
 Hover primary and secondary cta button background
-
-``Blue disabled: #85a3e0;``<br />
-Disabled primary cta button background, disabled secondary cta button border
 
 ``Red: #dd3333;``<br />
 Alert, error message
