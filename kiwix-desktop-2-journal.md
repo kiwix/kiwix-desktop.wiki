@@ -2,6 +2,15 @@
 ## About this document
 This document is work in progress and will be updated regularly. I’ll try to keep these notes as comprehensible as possible but it might occur that context might be missing here and there.
 
+## 2018-06-21 | Kiwix Design Call
+### Feedback
+- Menu: Print and Exit from „File“ section is redundant. Robin will remove it from the „File“ menu. (Stephane, Mathieu)
+- Suggests that the interface should also show that an source file update is available when reading an article. Best in a non intrusive way (e.g. „There’s a new ZIM file available that contains this article you’re currently reading.“). Robin will provide a design for that. (Mathieu)
+- Local Kiwix server: Move „IP port to listen“ to settings, it’s  a power users thing (Mathieu)
+- „UI Language“ and „Content language“ in settings is currently confusing. We agreed on just showing „Language“ for the app and content language can be set in the library and/or article search results page. (Stephane, Mathieu, Robin)
+- „Open web links with:“ should list „System default“ as well (Mathieu)
+- „New tabs open with:“ ideas: Library or ZIM file home page (Mathieu)
+
 ## 2018-06-06 | Reading Design Review
 - Design critique: Kiwix Desktop 2 TOC/Reading lists
 - Est. time required: 10 min
