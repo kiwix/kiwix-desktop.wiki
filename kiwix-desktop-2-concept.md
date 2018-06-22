@@ -1,42 +1,83 @@
 # Kiwix Desktop 2 Design Concept
-## About this document
-Please be aware that this document is work in progress and will be updated regularly.
-
-## Minimum viable product (MVP)
-### General
-- Open/active tabs are remembered in the next launch when Kiwix quit Kiwix. Preference can be disabled in the app’s settings.
-- The app also remembers active book filters. Preference can be disabled in the app’s settings. 
-- External links within the Kiwix app open in the operating system’s default browser
-
-### Typography
-- Typeface Choice on Windows: Segoe UI (native)
-
-- [ ] Todo (Robin): Evaluate default typeface on Linux (Ubuntu/Fedora)
-
-### Ressources
+## Links / Ressources 
 - [Visual designs on InVision](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/292693472)
 - [Kiwix desktop 2 journal](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Journal)
 - [Kiwix app icons](https://www.dropbox.com/sh/ymmidb8gmfs1czk/AADpT8mbZnb6cuhfj1l0LF73a?dl=0)
 
-### Design
+## General
+- Open/active tabs are remembered for the next launch of Kiwix when previously quit by users. This preference can be disabled in the app’s settings.
+- The app remembers active book filters upon next launch. This preference can be disabled in the app’s settings. 
+- External links within Kiwix open in the operating system’s default browser
+
+## Design
 - Layout grid: Based on a 1024px to make it as accessible as possible
 - Baseline grid: Design bases on a 8px baseline
 - Design approach: Smallest resolution first (similar to mobile first): if it works on smaller screens it works on bigger screens as well
-- App design is constantly being tested in low resolutions (Tool: SwitchResX)
+- App design is constantly being tested in low resolutions
 - Base Font Size (16px)
 - Keyboard accessible
 - Click/tap targets at least 40x40px (makes it accessible for hybrid devices with touch screens)
+- Typeface:
+	- Segoe UI on Windows (all visuals are designed with Segoe UI)
+	- Ubuntu on Linux: Native on Ubuntu, [Download](https://fonts.google.com/specimen/Ubuntu), [Wikipedia](https://en.wikipedia.org/wiki/Ubuntu_(typeface))
 
-- [ ] Todo (Robin): Define button states
+## Typography
 
-### Tabs
+
+## Colors
+
+```
+White: #ffffff;
+
+Soft grey: #eaecf0;
+/*Kiwix browser interface, light separator line*/
+
+Light grey: #cccccc;
+/*Border, label/placeholder disabled state, separator line*/
+
+Dark grey: #666666;
+/*Placeholder text, table header default state*/
+
+Light blue: #d9e9ff;
+/*Icon background enabled/active state, active search filter in address bar, in-page search result highlight*/
+
+Blue: #3366cc;
+/*Link, primary cta button background and border, secondary cta button border, download indicator, icon border enabled/active state, keyboard focus (2px border)*/
+
+Blue bright: #447ff5;
+/*Hover primary and secondary cta button background*/
+
+Blue disabled: #85a3e0;
+/*Disabled primary cta button background, disabled secondary cta button border*/
+
+Red: #dd3333;
+/*Alert, error message*/
+
+Black: #000000
+```
+
+## Notifications
+- Kiwix app uses native notifications on Windows and Linux
+- Notification inventory
+	- Download completed: The item „Wikipedia English“ has been downloaded.
+		- Behavior: A click on the respective notification opens the local files page in the Kiwix library
+	- Update completed: The item „Wikipedia English“ has been updated. 
+		- Behavior: A click on the respective notification opens the local files section in the Kiwix library.
+	- Update available: A newer version of „Wikipedia English“ is ready to download. 
+		- Behavior: A click on the respective notification opens the update section in the Kiwix library
+	- Kiwix update available: A newer version of the Kiwix Desktop app is ready to download. Click here to update.
+		- Behavior depends on technical feasibility: 
+			- Ideal scenario if built-in app updates are supported: a click start the update wizard on the respective operating system. 
+			- If built-in app updates are **not** supported, a click leads to the respective download URL and automatically starts downloading the newer version. In this case, the installation needs to be done manually by the user.
+
+## Tabs
 - An tab element contains of a favicon (highly important to for users to orient if multiple tabs are open), its title and an always visible close option
 - The tab bar is always visible
 - Tabs are navigable through keyboard shortcuts: *Ctrl 1 - Ctrl - 9*
 - Moving tabs is possible via keyboard shortcut: *Ctrl Alt + Arrow left/right*)
 - New tabs can be opened by clicking **+** in the tab bar or by using the keyboard shortcut: *Ctrl + T*. New tabs open with „Top articles“ by default. Top articles include reading list and frequently visited articles. Users can choose alternative behaviors for new tabs in settings. Alternatives: Open new tab s with: „Empty page“ or „Same page“.
 
-### Toolbar
+## Toolbar
 - Contents
 	- Show the previous page
 	- Show the next page
@@ -45,13 +86,13 @@ Please be aware that this document is work in progress and will be updated regul
 	- Full screen mode (show/hide toolbar)
 		- If toolbar is hidden, it reveals the toolbar on mouse over (similar to Google Chrome’s behavior)
 
-### Full screen mode
+## Full screen mode
 - Full screen mode can be entered by clicking the icon in the toolbar (top right)
 - It completely hides the Kiwix browser
 - Users can exit the full screen mode by hovering to the top of the screen or by pressing the keyboard shortcut (*F12* on Windows)
 - [ ] Question @Mathieu: Since Windows doesn’t feature a „real full screen mode“, I’ve positioned the Kiwix full screen icon between the standard „window management“ features on the top right (between minimize and maximize on Windows). Is that technically possible? From a structural point of view, it’s the most logical positioning.
 
-### Menu
+## Menu
 - The Kiwix browser menu is accessible via „Menu“ icon (three dots) in the toolbar
 - Below these toolbar shortcuts, a classic Windows menu can be found
 - Menu information architecture and corresponding keyboard shortcuts:
@@ -69,9 +110,6 @@ Please be aware that this document is work in progress and will be updated regul
 		- Open recent 
 			- Displays a list of recently opened files
 		- Save page as ... *Ctrl S*
-		- Print *Ctrl P*
-			- Unified „Print“ and „Print to PDF“ since this is handled by system dialog
-		- Exit *Ctrl Shift Q*
 	- Edit *E when menu is open*
 		- Search articles *Ctrl L*
 		- Search library *Ctrl Shift L*
@@ -84,9 +122,8 @@ Please be aware that this document is work in progress and will be updated regul
 			- Moved to quick access in menu and renamed it to „Settings“
 	- View *V when menu is open*
 		- Enter/Exit full screen [icon] *F11* 
-		- Show/Hide sidebar [icon] *Ctrl Shift L*
-		- Show/Hide table of contents sidebar [icon] *Ctrl Shift 1*
-		- Show/Hide reading list sidebar [icon] *Ctrl Shift 2*
+		- Show/Hide table of contents [icon] *Ctrl Shift 1*
+		- Show/Hide reading list [icon] *Ctrl Shift 2*
 		- Zoom
 			- Zoom in *Ctrl +*
 			- Zoom out *Ctrl –*
@@ -120,7 +157,7 @@ Please be aware that this document is work in progress and will be updated regul
 		- A click on „Donate to support Kiwix“ opens up a new tab in the default web browser that leads to a Kiwix donation page. *Remark: I haven’t found a dedicated donation page for Kiwix, only the donation element in the footer on kiwix.org. I recommend to create a separate donation page to lead users there when clicking this link in the app.* 
 	- Exit [icon] *Ctrl Shift Q* 
 
-### Table of contents
+## Table of contents
 - The table of contents can be accessed by clicking the bottom left icon in an article. The icon only appears when a table of contents is available.
 - Once an item has been clicked in the table of contents, the article page on the right scrolls to the corresponding position.
 - The TOC can be hidden again via „Hide“ button
@@ -130,7 +167,7 @@ Please be aware that this document is work in progress and will be updated regul
 		- Table of contents highlights where search results are found
 		- Previous / next is accessible via buttons in the sidebar or with the keyboard shortcuts *Ctrl G* (next) or *Ctrl Shift G* (previous)
 
-### Reading list
+## Reading list
 - The reading list can be accessed by clicking its dedicated icon in the toolbar
 - Reading lists provide basic functionality to save/favorite/bookmark articles
 - A reading list icon appears as soon as an article has been fully loaded. It replaces the search icon (magnifier glass) on the left side of the address bar
@@ -140,34 +177,29 @@ Please be aware that this document is work in progress and will be updated regul
 - The reading list in the sidebar shows the most recently added articles first and lets users filter the list
 - A blue dot next to the article title in the reading list (sidebar) indicates that an article has been added recently. If users click on an article, a tab with the page opens and the blue dot disappears
 - The reading list can be hidden again via „Hide“ button or by pressing the icon in the toolbar
+- Once an article has been added to the reading list, it is stored locally and available to read at any time. Even if the corresponding ZIM file has been removed. 
+	- Plan B: If storing reading list items locally is technically not possible, the item’s description displays (in red): The library item „Wikipedia English“ that contained this article has been removed. A click on the item should take users to the library and highlight the ZIM file that needs to be downloaded.
 
-- [ ] Todo (Robin): Provide design for reading list item where the source (ZIM file) has been removed from the library)
+## Search
+- Searches across all books by default (can be filtered) see chapter „Search filter“
+- After typing, the address bar auto suggests relevant search results. I’ll leave the complexity of the search up to Mathieu but I’m happy consult here.
+- Search results can be selected by mouse or keyboard and the return key takes users to the respective page in the active tab.
+- The auto suggest dropdown displays results from the reading lists, history and open tabs
 
-### Search
-- Default search across all books (can be filtered) see chapter „Search Filter“
-- After typing, the address bar auto suggests relevant search results (I’ll leave the complexity of the search up to Mathieu but I’m happy to consult) here
-- Search results can be selected by mouse or keyboard and the return key takes users to the respective page
-- Searches across favorites and search history
+## Search results page
+- Typing a search term in the address bar and hitting enter (without selecting an entry from the search suggestions) takes users to a dedicated search page. 
+- It consists of a sidebar element that lets users filter results by category and language
+- Not sure if it’s necessary due to the fact the app runs offline and will be performant by design: The visuals feature [lazy loading](https://en.wikipedia.org/wiki/Lazy_loading) (load as users scroll) to reveal results quicker
 
-- [ ] Todo (Robin): Empty state of search field? What is displayed when there are no books added yet? And when the search field is clicked on? Bookmarks? Recent search? Safari displays bookmarks and frequently visited. Chrome and FF don’t use the pattern.
-- [ ] Todo (Robin): No search results, suggest to download books via media library
-
-#### Search filter
+## Search filter
 - Default search -> All books
 - If a custom search is active, e.g. when „Wikipedia EN“ is disabled as a search source, a number next to the search icon indicates how many sources are currently being searched (in the visual example: 6 active sources)
 - If only one specific source is being searched, the indicator next to the icon displays the source’s full name (in the visual example: „Wikipedia EN“)
 - If a user specifically opens a book from the library, it automatically applies the filter for that respective book. It’s displayed in the address bar at the top
 - Once a specific search filter is set, the app remembers the choice
 
-- [ ] Todo (Robin): Add possibility to quickly remove a filter in search bar (e.g. with an „x“ to reset)
-
-#### Search results page
-- Typing a search term in the address bar and hitting enter (without selecting an entry from the search suggestions) takes users to a dedicated search page. 
-- It currently consists of a sidebar element that lets users filter results by category and language
-- Not sure if it’s necessary due to the fact the app runs offline and will pretty quick: The designs feature [lazy loading](https://en.wikipedia.org/wiki/Lazy_loading) (load as users scroll) to reveal results quicker
-
-### Library
-#### How to navigate to, browse and search the library
+## Library
+### How to navigate to, browse and search the library
 - Users can access the Kiwix library via permanent tab in the tab bar
 - Default view prioritization: 1) Local books 2) Online books
 - Book search:
@@ -186,22 +218,23 @@ Please be aware that this document is work in progress and will be updated regul
 	- The details view provides extended information about a file
 		- Contains file description, release notes, meta file info and the option to remove files from the local library
 
-#### [Download and open books](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126314) (InVision Screen # 14-17)
+### [Download and open books](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126314) (InVision Screen # 14-17)
 - Books can be downloaded by clicking the blue download link
 - Once clicked, a download status indicator appears below the clicked button. It features the current download progress.
 - To also indicate that a book is currently downloaded, an icon with the download status is added to the main toolbar of the app. This makes sure that users are informed about an ongoing download in all views of the app. A click on that icon takes the user to the Kiwix library tab which lists books that are currently downloaded first.
 - „Open“ opens the home page of the book in a new tab next the „Kiwix library“ tab and adds a book specific filter to the article search in the app’s toolbar. The user assumption here is that once a user decides to open a specific book, the search should only display results from within the book. The filter in the toolbar however, can be reset at any time
 
-#### [Updating / extending books](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126321) (InVision Screen # 18-20)
-- If a book update is available: an „Update“ section appears in the sidebar
+### [Updating / extending books](https://wikimedia.invisionapp.com/share/76HOSGZDK3H#/screens/294126321) (InVision Screen # 18-20)
+- If a book update is available: 
+	- A blue indicator (blue ball in Kiwix logo) in the permanent Kiwix library tab informs users about the update.
+	- An „Update“ section appears in the library sidebar. 
 - The „Update“ section in the sidebar features a „notification“ bubble that shows how many updates are available
 - After clicking the update button, the download indicator appears
 - Users can continue to use the app while performing updates/downloads
 - Once updated, the book’s meta info „Date“ displays the latest update date
+- [On article level](https://wikimedia.invisionapp.com/d/main/#/console/14005283/304598094/preview): an indication message at the top of an article informs users about updates.
 
-- [ ] Todo (Robin): Design a notification system (use native notifications on Windows or Linux?) for the user that informs about a finished download and  a dialog that asks if the old version of the file should be kept or not. Use native notification system on Windows/Linux for this functionality as far as possible.
-
-### Local Kiwix server
+## Local Kiwix server
 - „Local Kiwix server“ can be accessed via menu in the toolbar.
 - Once clicked, a dialog appears that lets users perform a server start („Start Kiwix server“)
 - If the server is running, an indicator icon in the toolbar appears. Clicking on the icon opens the „Local Kiwix server“ dialog.
@@ -209,19 +242,19 @@ Please be aware that this document is work in progress and will be updated regul
 - „Open in browser“ opens the URL in the system’s default browser.
 - A number input field allows to change the IP port (same functionality as in Kiwix Desktop 1)
 
-### Settings
+## Settings
 - Settings information architecture:
-	- UI language (default: system language) [dropdown]
-	- Content language (default: system language) [dropdown]
-	- Open web links with: (default: system browser) [dropdown]
-	- New tabs open with: (default: Top articles, options: Empty page, Same page)
+	- UI language (default: system language) [select]
+	- Open web links with: (default: system browser) [select]
+	- New tabs open with: (default: Top articles, options: Empty page, Same page) [select dropdown]
 	- Remember tabs (default: checked) [checkbox]
 	- Remember book filters (default: checked) [checkbox]
-	- Font size / Zoom level (default: 100%) [dropdown]
+	- Font size / Zoom level (default: 100%) [select]
+	- Port for local Kiwix server: (default: 8000) [number input]
 - To structure available options, setting groups can be introduced. It doesn’t make sense at this point since the amount of options is currently manageable. With that said, also a „Search settings“ feature could make sense as the app continues to evolve.
 
-### Help
-- [ ] Todo (Robin): Provide design for help page
+## Help
+- [ ] Todo (Robin): Provide concept for help page
 
 ## Future / Feature ideas
 - Browsing history? Similar to web browsers? E.g. when searching books?
