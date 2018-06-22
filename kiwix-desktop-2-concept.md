@@ -11,7 +11,6 @@
 
 ## Design
 - Layout grid: Based on a 1024px to make it as accessible as possible
-- Baseline grid: Design bases on a 8px baseline
 - Design approach: Smallest resolution first (similar to mobile first): if it works on smaller screens it works on bigger screens as well
 - App design is constantly being tested in low resolutions
 - Base Font Size (16px)
@@ -20,9 +19,11 @@
 
 
 ## Typography
+The app is designed on a 4px baseline grid. Make sure to use 4px spaces for margins, paddings and line heights for consistency.
+
 ### Typeface
-	- Segoe UI on Windows (all visuals are designed with Segoe UI)
-	- Ubuntu on Linux: Native on Ubuntu, [Download](https://fonts.google.com/specimen/Ubuntu), [Wikipedia](https://en.wikipedia.org/wiki/Ubuntu_(typeface))
+- Segoe UI on Windows (all visuals are designed with Segoe UI)
+- Ubuntu on Linux: Native on Ubuntu, [Download](https://fonts.google.com/specimen/Ubuntu), [Wikipedia](https://en.wikipedia.org/wiki/Ubuntu_(typeface))
 
 ### Sizing
 #### H1
@@ -59,12 +60,13 @@ font-weight: bold;
 ```
 font-size: 16px;
 line-height: 24px;
-font-weight: bold;
 ```
 
 #### Article navigation
+```
 font-size: 16px;
 line-height: 32px;
+```
 
 #### Additional definitions, mainly for usage in UI
 ```
