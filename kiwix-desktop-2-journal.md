@@ -4,12 +4,18 @@ This document is work in progress and will be updated regularly. I’ll try to k
 
 ## 2018-06-21 | Kiwix Design Call
 ### Feedback
-- Menu: Print and Exit from „File“ section is redundant. Robin will remove it from the „File“ menu. (Stephane, Mathieu)
-- Suggests that the interface should also show that an source file update is available when reading an article. Best in a non intrusive way (e.g. „There’s a new ZIM file available that contains this article you’re currently reading.“). Robin will provide a design for that. (Mathieu)
-- Local Kiwix server: Move „IP port to listen“ to settings, it’s  a power users thing (Mathieu)
+- Menu: Print and Exit from „File“ section is redundant (Stephane, Mathieu)
+	- [x] Done, [check it out here](https://wikimedia.invisionapp.com/d/main/#/console/14005283/299661184/preview) (Robin, 2018-06-22)
+- Suggests that the interface should also show that an source file update is available when reading an article. Best in a non intrusive way, e.g. „There’s a new ZIM file available that contains this article you’re currently reading“ (Mathieu)
+	- [x] Done, [check it out here](https://wikimedia.invisionapp.com/d/main/#/console/14005283/304598094/preview) (Robin, 2018-06-22)
+- Local Kiwix server: Move „IP port to listen“ to settings, it’s  a setting for power users (Mathieu)
+	- [x] Done, [check it out here](https://wikimedia.invisionapp.com/d/main/#/console/14005283/303212835/preview) and [here](https://wikimedia.invisionapp.com/d/main/#/console/14005283/303981034/preview) (Robin, 2018-06-22)
 - „UI Language“ and „Content language“ in settings is currently confusing. We agreed on just showing „Language“ for the app and content language can be set in the library and/or article search results page. (Stephane, Mathieu, Robin)
+	- [x] Done, [check it out here](https://wikimedia.invisionapp.com/d/main/#/console/14005283/303981034/preview) (Robin, 2018-06-22)
 - „Open web links with:“ should list „System default“ as well (Mathieu)
+	- [x] Done, concept updated accordingly (Robin, 2018-06-22)
 - „New tabs open with:“ ideas: Library or ZIM file home page (Mathieu)
+	- Robin: Library is already accessible in pinned tab at any time in the app.
 
 ## 2018-06-06 | Reading Design Review
 - Design critique: Kiwix Desktop 2 TOC/Reading lists
