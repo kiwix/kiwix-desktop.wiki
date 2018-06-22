@@ -26,33 +26,33 @@
 
 ## Colors
 
-White: #ffffff;
+White: #ffffff;<br />
 
-Soft grey: #eaecf0;
+Soft grey: #eaecf0;<br />
 Kiwix browser interface, light separator line
 
-Light grey: #cccccc;
+Light grey: #cccccc;<br />
 Border, label/placeholder disabled state, separator line
 
-Dark grey: #666666;
+Dark grey: #666666;<br />
 Placeholder text, table header default state
 
-Light blue: #d9e9ff;
+Light blue: #d9e9ff;<br />
 Icon background enabled/active state, active search filter in address bar, in-page search result highlight
 
-Blue: #3366cc;
+Blue: #3366cc;<br />
 Link, primary cta button background and border, secondary cta button border, download indicator, icon border enabled/active state, keyboard focus (2px border)
 
-Blue bright: #447ff5;
+Blue bright: #447ff5;<br />
 Hover primary and secondary cta button background
 
-Blue disabled: #85a3e0;
+Blue disabled: #85a3e0;<br />
 Disabled primary cta button background, disabled secondary cta button border
 
-Red: #dd3333;
+Red: #dd3333;<br />
 Alert, error message
 
-Black: #000000
+Black: #000000<br />
 
 ## Notifications
 - Kiwix app uses native notifications on Windows and Linux
