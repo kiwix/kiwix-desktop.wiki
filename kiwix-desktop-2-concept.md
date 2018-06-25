@@ -306,7 +306,7 @@ Alert, error message
 - To structure available options, setting groups can be introduced. Currently this is not necessary since the amount options is manageable. With that said, also a „Search settings“ feature could make sense at a later stage.
 
 ## Universal content page
-The [universal content page](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/304039581) can be used to display different type’s of information within Kiwix. The most obvious one is the Kiwix Help page. It consists of a navigation (left) and article section (right). It can also be used to create content’s of dialogs, [here’s an example of the about dialog](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/304509198).
+The [universal content page](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/304039581) can be used to display different type’s of information within Kiwix. The most obvious one is the Kiwix Help page. It consists of a navigation (left) and article section (right). It can also be used to create content in dialogs, [here’s an example of the about dialog](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/304509198).
 
 ## Future / Feature ideas (please extend @Kiwix-Team!)
 - Introduce ZIM extensions
