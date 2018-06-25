@@ -5,7 +5,7 @@
 - [App summary](https://docs.google.com/document/d/1VLU-JhOwvfoJKsJ6xZoU1lr56Qp5Csq9SeVaIta6scs/edit)
 - [Visual designs on InVision](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/292693472)
 - [Kiwix desktop 2 journal](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-Journal)
-- [Download Kiwix desktop 2 delivery (2018-06-24)](https://www.dropbox.com/sh/p621jd89x1c6hpi/AAB3Fetvx_YMkOnjV3O07eQma?dl=0)
+- [Kiwix desktop 2 delivery (2018-06-24)](https://www.dropbox.com/sh/p621jd89x1c6hpi/AAB3Fetvx_YMkOnjV3O07eQma?dl=0)
 
 ## Design
 - The layout grid bases on 1024px to make it as accessible as possible. The visuals are created with a „smallest desktop resolution first“ design approach, which is similar to „mobile first“. If it works on smaller screens it works on bigger screens as well.
