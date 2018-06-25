@@ -2,6 +2,20 @@
 ## About this document
 This document is work in progress and will be updated regularly. I’ll try to keep these notes as comprehensible as possible but it might occur that context might be missing here and there.
 
+## 2018-06-24 | Kiwix Desktop 2 Design Delivery
+Hi all
+
+As promised, here’s a first delivery of the Kiwix Desktop 2 Design. I’ve completed the [Kiwix Desktop 2 Design](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-concept) concept, updated it with links to the visuals and added a resources chapter. The most interesting download link for @Mathieu is probably the delivery file:
+
+[LINK TO FILE]
+
+It contains the design source file, screen exports with pixel measurements, an icon library and fonts. Also of interest could be the chapter „Typography“ and „Colors“ in the [concept](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-concept). In addition to the screen exports with measurements, it also provides written color and CSS definitions. All of this should make sure to get you started with the implementation of the designs.
+
+Let me know if you have any questions.
+
+Cheers,  
+Robin
+
 ## 2018-06-21 | Kiwix Design Call
 ### Feedback
 - Menu: Print and Exit from „File“ section is redundant (Stephane, Mathieu)
