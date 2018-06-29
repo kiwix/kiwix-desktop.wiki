@@ -290,4 +290,7 @@ Try to run kiwix-desktop. Fails because of error 0xc000007b
 - Advanced system parameter [new window]
 - Env var
 
+## Find dll needed
+
+You can use http://www.dependencywalker.com/
 
