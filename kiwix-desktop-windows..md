@@ -80,10 +80,22 @@ Add C:\pkg-config-lite\bin to PATH (see annex)
 
 ## Install VC
 
-...
+Download Visual Studio from here : https://visualstudio.microsoft.com/fr/thank-you-downloading-visual-studio/?sku=Community&rel=15#
+
+Run the installer and select "Install Visual Studio 2017 Community" (Or equivalent)
+
+Change the install directory to `C:\MSVC`
+
+Select "C++ Desktop Development"
+If you are short is disk space, you can unselect everything but (in the right panel):
+- `SDK Windows 10 (10.0.17134.0)` (or last version)
+- `Tools VC++ 2017 version 15.7 v14.14 (last version)`
+- `Static analytic tools`
+
+However, do not select them directly in "Individual Components" (It will not properly setup)
 
 VC will be installed, but the cl compilator will not be in the path by default.
-You will need to run C:\VC\....\vcvars64.bat in cmd to have it.
+You will need to run `C:\MSVC\VC\Auxiliary\Build\vcvars64.bat` in cmd to have it.
 
 ## Install msys2
 
