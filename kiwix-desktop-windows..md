@@ -112,7 +112,7 @@ get http://zlib.net/fossils/zlib-1.2.11.tar.gz
 get https://wrapdb.mesonbuild.com/v1/projects/zlib/1.2.11/3/get_zip
 Extract both in zlib directory.
 cd zlib
-meson . build --prefix C:/Users/\<myuser\>/dependencies --default-library static --buildtype release
+meson . build --prefix C:/Users/<myuser>/dependencies --default-library static --buildtype release
 cd build
 ninja
 ninja install
@@ -185,10 +185,10 @@ $XAPIAN_SOURCE/configure \
   CC="cl -nologo" \
   CXX="$XAPIAN_SOURCE/compile cl -nologo" \
   CXXFLAGS="-EHsc -MD" AR=lib \
-  CPPFLAGS="-I/c/User/\<myuser\>/dependencies/include" \
-  LDFLAGS="-L/c/User/\<myuser\>/dependencies/lib" \
+  CPPFLAGS="-I/c/User/<myuser>/dependencies/include" \
+  LDFLAGS="-L/c/User/<myuser>/dependencies/lib" \
   --disable-backend-remote \
-  --prefix=/c/Users/\<myuser\>/dependencies
+  --prefix=/c/Users/<myuser>/dependencies
 ```
 Mention the `-MD` options, because it is not added by default by xapian buildsystem. As meson will add it,
 we need it here else MSVC will complains at final link.
@@ -235,7 +235,7 @@ VC\...\vcvars64.bat
 git clone https://github.com/openzim/libzim
 cd libzim
 git checkout windows (when branch exists else patch)
-meson . build --prefix C:/Users/\<myuser\>/dependencies --default-library static --buildtype release
+meson . build --prefix C:/Users/<myuser>/dependencies --default-library static --buildtype release
 cd build
 ninja
 ninja install
@@ -250,7 +250,7 @@ VC\...\vcvars64.bat
 git clone https://github.com/kiwix/kiwix-lib
 cd kiwix-lib
 git checkout windows (when branch exists else patch)
-meson . build --prefix C:/Users/\<myuser\>/dependencies --default-library static --buildtype release
+meson . build --prefix C:/Users/<myuser>/dependencies --default-library static --buildtype release
 cd build
 ninja
 ninja install
