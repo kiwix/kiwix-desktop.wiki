@@ -97,7 +97,7 @@ Install it in C:\msys64 (the default)
 
 ...
 
-# Lets start
+# Let's start
 
 ## Install zlib
 
@@ -112,7 +112,7 @@ get http://zlib.net/fossils/zlib-1.2.11.tar.gz
 get https://wrapdb.mesonbuild.com/v1/projects/zlib/1.2.11/3/get_zip
 Extract both in zlib directory.
 cd zlib
-meson . build --prefix C:/Users/<myuser>/dependencies --default-library static --buildtype release
+meson . build --prefix C:/Users/\<myuser\>/dependencies --default-library static --buildtype release
 cd build
 ninja
 ninja install
@@ -123,7 +123,7 @@ ninja install
 The pre-build version of libzim is multi arch, we can directly use it.
 
 - Dl lzma archive (https://tukaani.org/xz/xz-5.2.4-windows.zip)
-- Extract it in C:/User/<myuser>/dependencies
+- Extract it in C:/User/\<myuser\>/dependencies
 - Add a pkgconfig file (because meson need it)
 
 ## Install pthread lib
@@ -138,7 +138,7 @@ We can get a implementation here :
 - ftp://sourceware.org/pub/pthreads-win32/dll-latest/include/pthread.h
 - ftp://sourceware.org/pub/pthreads-win32/dll-latest/include/sched.h
 
-Copy them in the right place in C:/User/<myuser>/dependencies.
+Copy them in the right place in C:/User/\<myuser\>/dependencies.
 
 ## dirent.h
 
@@ -146,7 +146,7 @@ Double surprise !
 
 This is the same for dirent.
 A implementation, header only can be found here. https://github.com/tronkko/dirent
-Just copy the dirent.h in C:/User/<myuser>/dependencies/include
+Just copy the dirent.h in C:/User/\<myuser\>/dependencies/include
 
 
 ## Install Xapian
@@ -185,10 +185,10 @@ $XAPIAN_SOURCE/configure \
   CC="cl -nologo" \
   CXX="$XAPIAN_SOURCE/compile cl -nologo" \
   CXXFLAGS="-EHsc -MD" AR=lib \
-  CPPFLAGS="-I/c/User/<myuser>/dependencies/include" \
-  LDFLAGS="-L/c/User/<myuser>/dependencies/lib" \
+  CPPFLAGS="-I/c/User/\<myuser\>/dependencies/include" \
+  LDFLAGS="-L/c/User/\<myuser\>/dependencies/lib" \
   --disable-backend-remote \
-  --prefix=/c/Users/<myuser>/dependencies
+  --prefix=/c/Users/\<myuser\>/dependencies
 ```
 Mention the `-MD` options, because it is not added by default by xapian buildsystem. As meson will add it,
 we need it here else MSVC will complains at final link.
@@ -235,7 +235,7 @@ VC\...\vcvars64.bat
 git clone https://github.com/openzim/libzim
 cd libzim
 git checkout windows (when branch exists else patch)
-meson . build --prefix C:/Users/<myuser>/dependencies --default-library static --buildtype release
+meson . build --prefix C:/Users/\<myuser\>/dependencies --default-library static --buildtype release
 cd build
 ninja
 ninja install
@@ -250,7 +250,7 @@ VC\...\vcvars64.bat
 git clone https://github.com/kiwix/kiwix-lib
 cd kiwix-lib
 git checkout windows (when branch exists else patch)
-meson . build --prefix C:/Users/<myuser>/dependencies --default-library static --buildtype release
+meson . build --prefix C:/Users/\<myuser\>/dependencies --default-library static --buildtype release
 cd build
 ninja
 ninja install
