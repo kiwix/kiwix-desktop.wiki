@@ -5,15 +5,17 @@ This document is work in progress and will be updated regularly. I’ll try to k
 ## 2018-06-24 | Kiwix Desktop 2 Design Delivery
 Hi all
 
-As promised, here’s a first delivery of the Kiwix Desktop 2 Design. I’ve completed the [Kiwix Desktop 2 Design](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-concept) concept, updated it with links to the visuals and added a resources chapter. The most interesting download link for @Mathieu is probably the delivery file:
+As promised, here’s a first delivery of the Kiwix Desktop 2 Design. I’ve completed the [design concept](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-concept) on Github, updated it with links to the visuals and added a resources chapter at the beginning. The most interesting download link for @Mathieu is probably the delivery file:
 
-[LINK TO FILE]
+[](https://www.dropbox.com/sh/p621jd89x1c6hpi/AAB3Fetvx_YMkOnjV3O07eQma?dl=0)
 
-It contains the design source file, screen exports with pixel measurements, an icon library and fonts. Also of interest could be the chapter „Typography“ and „Colors“ in the [concept](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-concept). In addition to the screen exports with measurements, it also provides written color and CSS definitions. All of this should make sure to get you started with the implementation of the designs.
+It contains the design source file (*.sketch), screen exports with pixel measurements (*.png), icon library (*.svg, 24x24px) and fonts used in the designs (*.ttf, „Segoe UI“ should be preinstalled on Windows though).  
 
-Let me know if you have any questions.
+Also of interest could be the chapter „Typography“ and „Colors“ in the [concept](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-Desktop-2-concept). In addition to the screen exports with measurements, it also provides written color and size definitions. 
 
-Cheers,  
+All of this should make sure to get you started with the implementation of the designs. Let me know if you have any questions.
+
+Thanks,
 Robin
 
 ## 2018-06-21 | Kiwix Design Call
