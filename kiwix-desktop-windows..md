@@ -74,9 +74,9 @@ and install meson in C:\meson
 
 We will need pkg-config to allow meson to find dependencies.
 pkg-config needs glib. Hopelly, there is a lite version without glib dependencie:
-DL https://sourceforge.net/projects/pkgconfiglite/files/0.28-1/
-Extract the zim to C:\ (it will create the directory pkg-config-lite)
-Add C:\pkg-config-lite\bin to PATH (see annex)
+- DL https://sourceforge.net/projects/pkgconfiglite/files/0.28-1/
+- Extract the zim to `C:\` (it will create the directory pkg-config-lite)
+- Add `C:\pkg-config-lite\bin` to PATH (see annex)
 
 ## Install VC
 
@@ -102,12 +102,16 @@ You will need to run `C:\MSVC\VC\Auxiliary\Build\vcvars64.bat` in cmd to have it
 Will will need something that look like a unix system on windows.
 
 DL http://repo.msys2.org/distrib/x86_64/msys2-x86_64-20180531.exe
-Follow the instruction there (https://www.msys2.org/) to have a up-to-date installation
+Follow the instruction there (https://www.msys2.org/) to have a up-to-date installation.  
 Install it in C:\msys64 (the default)
 
 ## Install Qt
 
-...
+DL the installer here : http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe
+
+- Install Qt in `C:\Qt`
+- No need to register
+- Install modules `QT->Qt 5.11.1->MSVC 2017 64 bits` and `Qt->Qt 5.11.1->Qt WebEngine`
 
 # Let's start
 
@@ -119,10 +123,10 @@ So we need to compile zlib ourselves.
 In a  cmd window :
 
 ```
-C:\VC\..\vcvars64.bat
-get http://zlib.net/fossils/zlib-1.2.11.tar.gz
-get https://wrapdb.mesonbuild.com/v1/projects/zlib/1.2.11/3/get_zip
-Extract both in zlib directory.
+C:\MSVC\VC\Auxiliary\Build\vcvars64.bat
+[get http://zlib.net/fossils/zlib-1.2.11.tar.gz]
+[get https://wrapdb.mesonbuild.com/v1/projects/zlib/1.2.11/3/get_zip]
+[Extract both in zlib directory.]
 cd zlib
 meson . build --prefix C:/Users/<myuser>/dependencies --default-library static --buildtype release
 cd build
@@ -140,21 +144,31 @@ The pre-build version of libzim is multi arch, we can directly use it.
 
 ## Install pthread lib
 
-Surprise !
-
 A lot of project use pthread to handle threads. However windows doesn't provide pthread.
-We can get a implementation here :
 
-- ftp://sourceware.org/pub/pthreads-win32/dll-latest/lib/x64/pthreadVC2.lib
-- ftp://sourceware.org/pub/pthreads-win32/dll-latest/dll/x64/pthreadVC2.dll
-- ftp://sourceware.org/pub/pthreads-win32/dll-latest/include/pthread.h
-- ftp://sourceware.org/pub/pthreads-win32/dll-latest/include/sched.h
+We can get a implementation here (https://www.sourceware.org/pthreads-win32/)
 
-Copy them in the right place in C:/User/\<myuser\>/dependencies.
+The pre-build version of pthread is compiled with MSVC 2010 which is not compatible with 2017 (Or you will have to play with dlls, and you don't want that).
+
+The simpler is to  compile pthread ourselves.
+Get the archive ftp://sourceware.org/pub/pthreads-win32/pthreads-w32-2-9-1-release.zip
+
+Extract the directory `pthreads.2`
+
+On a cmd window
+
+```
+C:\MSVC\VC\Auxiliary\Build\vcvars64.bat
+cd C:\pthread\directory
+nmake clean VC
+copy pthread.h sched.h C:\Users\<myuser>\dependencies\include
+copy pthreadVC2.dll C:\Users\<myuser>\dependencies\bin
+copy pthreadVC2.lib C:\Users\<myuser>\dependencies\lib
+```
+
+Create a pkg-config file.
 
 ## dirent.h
-
-Double surprise !
 
 This is the same for dirent.
 A implementation, header only can be found here. https://github.com/tronkko/dirent
@@ -163,15 +177,14 @@ Just copy the dirent.h in C:/User/\<myuser\>/dependencies/include
 
 ## Install Xapian
 
-That's the tricky part.
-Xapian folks have started to make xapian support MSVC compilation.
+That's a tricky part.
+Xapian's team has started to make xapian support MSVC compilation.
 It should be available in the next release but for now we have to use the master branch of the git repository.
 
-Le's go :
-First : Cry, then run cmd
+Le's go : .. In a cmd window :
 
 ```
-C:\VC\...\vcvars64.bat
+C:\MSVC\VC\Auxiliary\Build\vcvars64.bat
 # We want to keep the path to cl in msys shell
 set MSYS2_PATH_TYPE=inherit
 # We don't want to have msys messup our path of option `-Tp` (but it is ok for other options...)
@@ -188,7 +201,6 @@ pacman -S make autotools
 git clone https://github.com/xapian/xapian
 cd xapian
 ./bootstrap 
-# Yes, it will compile a patched version of autotool, autoconf, libtool, ...
 cd ..
 export XAPIAN_SOURCE=$(pwd)/xapian/xapian-core
 mkdir xapian-build
@@ -205,7 +217,7 @@ $XAPIAN_SOURCE/configure \
 Mention the `-MD` options, because it is not added by default by xapian buildsystem. As meson will add it,
 we need it here else MSVC will complains at final link.
 
-Do almost the same things on linux, but use `./configure --enable-maintainer-mode --disable-documentation`
+Do almost the same things on linux, but use `./configure --enable-maintainer-mode --disable-documentation`  
 `make` xapian on linux.
 
 On the msys2 window on Windows :
@@ -215,7 +227,7 @@ make
 ```
 
 It will complain about missing (source) files, find them in xapian directory on linux and copy them on Windows.
-Then it will complain about missing man source (*.1). Simply find then in the makefile and remove them (Makefile and doc/Makefile).
+Then it will complain about missing man source (*.1), simply find then in the makefile and remove them (Makefile and doc/Makefile).
 
 Finally
 
@@ -224,26 +236,20 @@ make
 make install
 ```
 
-Scream of joy, you have succeed to compile xapian !
+You have succeed to compile xapian !
 
 ## Install icu
 
-dl archive http://download.icu-project.org/files/icu4c/62.1/icu4c-62_1-Win64-MSVC2017.zip
-extract
+dl archive http://download.icu-project.org/files/icu4c/62.1/icu4c-62_1-Win64-MSVC2017.zip  
+extract  
 create icu18n.pc
-
-## Patch winnt
-
-Yes, libzim with meson will fail because of winnt.h. I don't know why but you can remove the instruction
-at line 11895 (and around) in C:\Program Files (x86)\Windows Kits\10\Include\10.0.17134.0\um\winnt.h
-
 
 ## Build libzim
 
 In cmd window:
 
 ```
-VC\...\vcvars64.bat
+C:\MSVC\VC\Auxiliary\Build\vcvars64.bat
 git clone https://github.com/openzim/libzim
 cd libzim
 git checkout windows (when branch exists else patch)
@@ -258,7 +264,7 @@ ninja install
 In cmd window:
 
 ```
-VC\...\vcvars64.bat
+C:\MSVC\VC\Auxiliary\Build\vcvars64.bat
 git clone https://github.com/kiwix/kiwix-lib
 cd kiwix-lib
 git checkout windows (when branch exists else patch)
@@ -273,22 +279,26 @@ ninja install
 In cmd window:
 
 ```
-VC\...\vcvars64.bat
+C:\MSVC\VC\Auxiliary\Build\vcvars64.bat
 git clone https://github.com/kiwix/kiwix-desktop
 cd kiwix-desktop
 git checkout windows (when branch exists else patch)
-C:\Qt\5.1.10\...\qmake
-Fix makefile
-Install make (triple suprise)
-make
-Fix makefile again
-make
-FIX MAKEFILE !!!
+C:\Qt\5.1.10\msvc2017_64_bin\qmake.exe
+```
+
+qmake somehow generate an invalide makefile.
+Open `Makefile.Release` and fix it:
+
+In the `LIBS = ...` line :
+- Change `kiwix.lib`, `zim.lib` and `pugixml.lib` to `libkiwix.a`, `libzim.a` and `libpugixml.a`
+- Add `icuin.lib`, `icuuc.lib` and `icudt.lib` after `z.lib`.
+
+And, then :
+```
 make
 ```
 
-Try to run kiwix-desktop. Fails because of error 0xc000007b
-
+In the `release` directory, there is a `kiwix-desktop.exe` !
 
 # Annexe
 
