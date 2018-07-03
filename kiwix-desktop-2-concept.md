@@ -8,6 +8,7 @@
 - [Kiwix desktop 2 delivery (2018-06-24)](https://www.dropbox.com/sh/p621jd89x1c6hpi/AAB3Fetvx_YMkOnjV3O07eQma?dl=0)
 
 ## Design
+### General
 - The layout grid bases on 1024px to make it as accessible as possible. The visuals are created with a „smallest desktop resolution first“ design approach, which is similar to „mobile first“. If it works on smaller screens it works on bigger screens as well.
 - App design has constantly been tested in low resolutions.
 - All parts of the app are keyboard accessible by design.
@@ -16,10 +17,10 @@
 - Default `box-shadow` for UI-elements (e.g. dialogs, menu, dropdown’s): `box-shadow: 2px 2px 6px 0 rgba(0,0,0,0.20);`.
 
 ### Typography
-The app is designed on a 4px baseline grid. Please make sure to use 4px spaces for margins, paddings and line heights to maintain the app’s consistency.
+The app is designed on a 4px baseline grid. Please make sure to use 4px spaces for margins, paddings and line heights to maintain visual consistency.
 
 #### Typeface
-- All visuals are designed with „Segoe UI“, a default typeface on Windows
+- All visuals are designed with „Segoe UI“, a default typeface on Windows.
 - On Linux, it’s recommended to use the Ubuntu typeface. It’s a default typeface on Ubuntu, [Download](https://fonts.google.com/specimen/Ubuntu), [Wikipedia](https://en.wikipedia.org/wiki/Ubuntu_(typeface)).
 
 ### Sizing
@@ -109,11 +110,11 @@ Alert, error message
 - The Kiwix app makes use of native notifications on Windows and Linux.
 - Notification inventory
 	- Download completed: The item „Wikipedia English“ has been downloaded.
-		- Behavior: A click on the respective notification opens the local files page in the Kiwix library
+		- Behavior: A click on the respective notification opens the local files page in the Kiwix library.
 	- Update completed: The item „Wikipedia English“ has been updated. 
 		- Behavior: A click on the respective notification opens the local files section in the Kiwix library.
 	- Update available: A newer version of „Wikipedia English“ is ready to download. 
-		- Behavior: A click on the respective notification opens the update section in the Kiwix library
+		- Behavior: A click on the respective notification opens the update section in the Kiwix library.
 	- Kiwix update available: A newer version of the Kiwix Desktop app is ready to download. Click here to update.
 		- Behavior depends on technical feasibility: 
 			- Ideal scenario if built-in app updates are supported: a click start the update wizard on the respective operating system. 
