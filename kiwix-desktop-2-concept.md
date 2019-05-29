@@ -275,7 +275,7 @@ Alert, error message
 - Books can directly be downloaded by clicking the blue download link.
 - Once clicked, a [download status indicator](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/300338422) appears below the clicked button. It features the current download progress.
 - To also indicate that a book is currently downloaded, a download status icon is added to the main toolbar of the app. This makes sure that users are informed about an ongoing download in all views of the app. A click on that icon takes the user to the Kiwix library tab which lists books that are currently downloaded first.
-- [A click on „Open“ leads users to the home page of the corresponding book](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/300338423) in a new tab next to „Kiwix library“. [It also adds a book specific search filter](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/300338424) in the app’s address bar. The user assumption here is that once a user decides to open a specific book, the search should only display results from this active book. The book filter in the toolbar can be reset at any time.
+- [A click on „Open“ leads users to the home page of the corresponding book](https://wikimedia.invisionapp.com/share/7UIVNGPS9CA#/screens/300338424) in a new tab next to „Kiwix library“. It also adds a book specific search filter in the app’s address bar. The user assumption here is that once a user decides to open a specific book, the search should only display results from this active book. The book filter in the toolbar can be reset at any time.
 
 ### Updating books
 - If a book update is available: 
