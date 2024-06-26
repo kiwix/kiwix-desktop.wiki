@@ -1,3 +1,12 @@
+Kiwix needs to write a few files on the filesystem to be able to work properly. Here are they!
+
+| Name                     | Purpose                                       | Path (Windows) | Path (Linux) | Customizable       |
+| ------------------------ | --------------------------------------------- | -------------- | ------------ | ------------------ |
+| `kiwix-desktop.session`  | Kiwix configuration (tabs, directories, ...)  |                |              | :+1:               |
+| `kiwix.session`          | Aria2 pending/incomplete download states      |                |              | :x:                |
+| `*.zim`                  | Downloaded (from Kiwix) ZIM files             |                |              | :x:                |
+
+
 # Files
 
 ## kiwix-desktop.session
