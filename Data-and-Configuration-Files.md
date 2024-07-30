@@ -1,6 +1,6 @@
 Kiwix needs to write a few files on the filesystem to be able to work properly. Here are they!
 
-|          Name           |               Purpose               |                 Modifiers                  |  Path (Windows)  |        Path (Linux Standard)         |             Path (Linux Flatpak)              | Customizable |
+|          File name(s)           |               Purpose               |                 Modifiers                  |  Path (Windows)  |        Path (Linux Standard)         |             Path (Linux Flatpak)              | Customizable |
 | :---------------------: | :---------------------------------: | :----------------------------------------: | :--------------: | :----------------------------------: | :-------------------------------------------: | ------------ |
 | `kiwix-desktop.session` |   Application session information   | URL, tab, ZIM import directory adjustments | `$APPDATA\kiwix` |      `$HOME/.local/share/kiwix`      | `$HOME/.var/app/org.kiwix.desktop/data/kiwix` | :+1:         |
 |     `kiwix.session`     |  Aria2 incomplete download states   |            Updates on downloads            | `$APPDATA\kiwix` |      `$HOME/.local/share/kiwix`      | `$HOME/.var/app/org.kiwix.desktop/data/kiwix` | :x:          |
